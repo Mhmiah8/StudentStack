@@ -1,141 +1,5 @@
 [
   {
-    "name": "Don’t Dilute to Build: Financing Hardware Growth",
-    "date": "2026-11-30T18:00:00.000Z",
-    "end_date": "2026-11-30T20:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/zx42d0t4",
-    "hosts": [
-      "Faith Skinner",
-      "Antler in the UK",
-      "Lorenzo Spreafico"
-    ],
-    "attendee_count": 86,
-    "scraped_date": "2026-11-30T17:59:31.101667"
-  },
-  {
-    "name": "Campaign Lab Autumn Hack Night!",
-    "date": "2026-11-30T19:00:00.000Z",
-    "end_date": "2026-11-30T22:00:00.000Z",
-    "location": "Newspeak House, 133 Bethnal Grn Rd, London E2 7DG, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/pn8du6nq",
-    "hosts": [
-      "Noam"
-    ],
-    "attendee_count": 44,
-    "scraped_date": "2026-11-30T17:59:31.101711"
-  },
-  {
-    "name": "[London] Bluehost AI Builder Tour, Competition for £22,500 awards",
-    "date": "2026-12-01T08:30:00.000Z",
-    "end_date": "2026-12-01T17:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/00aif4vf",
-    "hosts": [
-      "AICamp admin",
-      "Krisha Jasani"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-11-30T17:59:35.919774"
-  },
-  {
-    "name": "Claude Code Workshop with Netlight",
-    "date": "2026-12-01T08:45:00.000Z",
-    "end_date": "2026-12-01T13:00:00.000Z",
-    "location": "etc.venues Monument, 8 Eastcheap, London EC3M 1AE, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/5xoww00t",
-    "hosts": [
-      "Netlight London",
-      "Build with Claude"
-    ],
-    "attendee_count": 67,
-    "scraped_date": "2026-11-30T17:59:35.919802"
-  },
-  {
-    "name": "merry vibe-mas: festive hackathon w/ tiiny.host + plugged",
-    "date": "2026-12-01T17:30:00.000Z",
-    "end_date": "2026-12-01T21:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/merryvibemas26",
-    "hosts": [
-      "Catherine Park",
-      "Elston"
-    ],
-    "attendee_count": 72,
-    "scraped_date": "2026-11-30T17:59:31.101739"
-  },
-  {
-    "name": "Behind the Build: Nicola Gunby, Founder of CLIQ [POSTPONED TO WT]",
-    "date": "2026-12-01T18:00:00.000Z",
-    "end_date": "2026-12-01T19:00:00.000Z",
-    "location": "London School of Economics and Political Science, Houghton St, London WC2A 2AE, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/ac47kd1w",
-    "hosts": [
-      "Cezara Zaharia"
-    ],
-    "attendee_count": 18,
-    "scraped_date": "2026-11-30T17:59:31.101757"
-  },
-  {
-    "name": "AI Soc Lecture 06: Build Your Own AI Agent",
-    "date": "2026-12-01T18:00:00.000Z",
-    "end_date": "2026-12-01T19:15:00.000Z",
-    "location": "Blackett Laboratory, Imperial College, South Kensington, London SW7 2AZ, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/luoujeh9",
-    "hosts": [
-      "Imperial AI"
-    ],
-    "attendee_count": 40,
-    "scraped_date": "2026-11-30T17:59:35.919827"
-  },
-  {
-    "name": "Source Code #4 — London meetup for journalists and technologists",
-    "date": "2026-12-01T18:00:00.000Z",
-    "end_date": "2026-12-01T21:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/jukl89pu",
-    "hosts": [
-      "Tristan Werkmeister",
-      "Marcela Kunova",
-      "Jacob Granger",
-      "Amanda Nunn"
-    ],
-    "attendee_count": 169,
-    "scraped_date": "2026-11-30T17:59:35.919844"
-  },
-  {
     "name": "Build a Game w/JavaFX #3: Break, Build & Create",
     "date": "2026-12-02T17:00:00.000Z",
     "end_date": "2026-12-02T19:00:00.000Z",
@@ -149,7 +13,7 @@
       "KCL Tech Events"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-11-30T17:59:31.101809"
+    "scraped_date": "2026-12-02T00:52:02.785614"
   },
   {
     "name": "Build with ASI:One: Fetch.ai x UCL DSS x CSS",
@@ -162,16 +26,17 @@
     "is_virtual": false,
     "url": "https://lu.ma/3jhbqh21",
     "hosts": [
-      "UCL Computer Science Society"
+      "UCL Computer Science Society",
+      "Fetch.ai Innovation Lab"
     ],
-    "attendee_count": 80,
-    "scraped_date": "2026-11-30T17:59:35.919890"
+    "attendee_count": 89,
+    "scraped_date": "2026-12-02T00:52:07.246461"
   },
   {
     "name": "Building for the Ummah: Baian.ai",
     "date": "2026-12-02T18:00:00.000Z",
     "end_date": "2026-12-02T19:30:00.000Z",
-    "location": "UCL Institute of Education, 20 Bedford Way, London WC1H 0AL, UK",
+    "location": "Roberts Building, London WC1E 7JE, UK",
     "city": "London",
     "country": "United Kingdom",
     "is_uk": true,
@@ -180,8 +45,8 @@
     "hosts": [
       "UCL ISoc Tech"
     ],
-    "attendee_count": 16,
-    "scraped_date": "2026-11-30T17:59:31.101827"
+    "attendee_count": 19,
+    "scraped_date": "2026-12-02T00:52:02.785678"
   },
   {
     "name": "Build Your API to the Physical World: Vision AI Agent Night + Win a Prize",
@@ -196,8 +61,8 @@
     "hosts": [
       "Viso Now"
     ],
-    "attendee_count": 25,
-    "scraped_date": "2026-11-30T17:59:35.919905"
+    "attendee_count": 28,
+    "scraped_date": "2026-12-02T00:52:07.246481"
   },
   {
     "name": "Claude Code Curious: 1 year anniversary 🎉",
@@ -213,7 +78,7 @@
       "Max Tatton-Brown"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-11-30T17:59:35.919919"
+    "scraped_date": "2026-12-02T00:52:07.246493"
   },
   {
     "name": "Conversations in the AI era | Builder Community Meetup",
@@ -230,8 +95,8 @@
       "Speechmatics",
       "Voice AI Space Events"
     ],
-    "attendee_count": 203,
-    "scraped_date": "2026-11-30T17:59:35.919931"
+    "attendee_count": 223,
+    "scraped_date": "2026-12-02T00:52:07.246510"
   },
   {
     "name": "Behind the Build: AI Demo night",
@@ -247,7 +112,7 @@
       "Yasmin Chalmers"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-11-30T17:59:35.919952"
+    "scraped_date": "2026-12-02T00:52:07.246529"
   },
   {
     "name": "Adornment Physics: Hackathon in a Church",
@@ -264,7 +129,7 @@
       "Khalil Ismail"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-11-30T17:59:31.101912"
+    "scraped_date": "2026-12-02T00:52:02.785741"
   },
   {
     "name": "Inside the Hedge Fund: Building Tech at Capula",
@@ -277,8 +142,8 @@
     "is_virtual": false,
     "url": "https://lu.ma/bpyk1ku0",
     "hosts": [],
-    "attendee_count": 38,
-    "scraped_date": "2026-11-30T17:59:31.101927"
+    "attendee_count": 53,
+    "scraped_date": "2026-12-02T00:52:02.785766"
   },
   {
     "name": "London | Claude x Okta Developer: Build Enterprise-Ready MCP for AI Agents",
@@ -296,23 +161,175 @@
       "Zahwah Jameel"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-11-30T17:59:35.919986"
+    "scraped_date": "2026-12-02T00:52:07.246558"
   },
   {
-    "name": "She Builds - Women In Tech",
-    "date": "2026-12-03T17:30:00.000Z",
+    "name": "Creative Block: Winter Builds",
+    "date": "2026-12-03T18:00:00.000Z",
     "end_date": "2026-12-03T21:00:00.000Z",
     "location": "",
     "city": "London",
     "country": "United Kingdom",
     "is_uk": true,
     "is_virtual": false,
-    "url": "https://lu.ma/cvu4k03v",
+    "url": "https://lu.ma/creativeblock-winterbuilds",
     "hosts": [
-      "Olivia Pakeltyte",
-      "Josie White"
+      "Brendan Rodgers",
+      "Faisa Mohamed",
+      "Alex Antoszek",
+      "Tem",
+      "Simon (Better Creating)",
+      "Jean-Baptiste Rogé",
+      "Lou Attal",
+      "Grant Mitchell",
+      "StJohn Smythe",
+      "Liz Vowal",
+      "Sally L"
     ],
-    "attendee_count": 52,
-    "scraped_date": "2026-11-30T17:59:35.920000"
+    "attendee_count": 250,
+    "scraped_date": "2026-12-02T00:52:02.785782"
+  },
+  {
+    "name": "UCL Entrepreneurs Hack Sprint: Fix London",
+    "date": "2026-12-03T18:00:00.000Z",
+    "end_date": "2026-12-03T20:00:00.000Z",
+    "location": "Jevons Lecture Theatre, B20, 30 Gordon St, London WC1H 0AX, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/39n852c6",
+    "hosts": [
+      "Rehaan Arora",
+      "Owen Yan"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-02T00:52:02.785806"
+  },
+  {
+    "name": "Circle of Kurds: The Exit Code",
+    "date": "2026-12-03T19:00:00.000Z",
+    "end_date": "2026-12-03T21:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/6k9yfu3x",
+    "hosts": [
+      "Arie Hawazie",
+      "Shad"
+    ],
+    "attendee_count": 12,
+    "scraped_date": "2026-12-02T00:52:07.246602"
+  },
+  {
+    "name": "MedTech Hackathon",
+    "date": "2026-12-04T09:00:00.000Z",
+    "end_date": "2026-12-04T17:00:00.000Z",
+    "location": "QMUL School of Law, 335 Mile End Rd, Bethnal Green, London E1 4NT, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/jpwi3o4h",
+    "hosts": [
+      "Christopher Chapman",
+      "Catherine Drescher"
+    ],
+    "attendee_count": 11,
+    "scraped_date": "2026-12-02T00:52:02.785840"
+  },
+  {
+    "name": "AI for Growth London: Build Your Demand Plan for 2027",
+    "date": "2026-12-04T10:00:00.000Z",
+    "end_date": "2026-12-04T12:30:00.000Z",
+    "location": "Cofoundry Space, 179 Tottenham Ct Rd, London W1T 7NZ, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/css9jg4e",
+    "hosts": [
+      "Bart Kowalczyk"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-02T00:52:07.246614"
+  },
+  {
+    "name": "Charity Tools Hack Day #1",
+    "date": "2026-12-04T10:30:00.000Z",
+    "end_date": "2026-12-04T16:30:00.000Z",
+    "location": "Newspeak House, 133 Bethnal Grn Rd, London E2 7DG, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/o0nte22k",
+    "hosts": [
+      "Bobi",
+      "Peyman Owladi",
+      "Edward Saperia",
+      "Noam"
+    ],
+    "attendee_count": 84,
+    "scraped_date": "2026-12-02T00:52:02.785861"
+  },
+  {
+    "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
+    "date": "2026-12-05T09:30:00.000Z",
+    "end_date": "2026-12-05T17:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/jl7wx52x",
+    "hosts": [
+      "Sammi Teki",
+      "Louis Le",
+      "Devin",
+      "Istiaq Abdullah",
+      "Darshan Chheda",
+      "Bulut Yazgan",
+      "Gabriel"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-02T00:52:07.246660"
+  },
+  {
+    "name": "Wellness Hackathon: Build AI That Makes People Feel Better",
+    "date": "2026-12-05T10:00:00.000Z",
+    "end_date": "2026-12-05T19:00:00.000Z",
+    "location": "Encode Hub, 41 Pitfield St, London N1 6DA, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/encode-4ntf",
+    "hosts": [
+      "Encode Club"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-02T00:52:07.246671"
+  },
+  {
+    "name": "Gaming Hack: Play with Purposes",
+    "date": "2026-12-06T09:30:00.000Z",
+    "end_date": "2026-12-06T18:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/eh93qaxe",
+    "hosts": [
+      "Nicole Jiang",
+      "Alma Ullén",
+      "Claudia Maggi",
+      "Manus Community"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-02T00:52:07.246687"
   }
 ]
