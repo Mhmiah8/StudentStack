@@ -1,120 +1,5 @@
 [
   {
-    "name": "Build a Game w/JavaFX #3: Break, Build & Create",
-    "date": "2026-12-02T17:00:00.000Z",
-    "end_date": "2026-12-02T19:00:00.000Z",
-    "location": "Bush House, 30 Aldwych, London WC2B 4BG, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/7dt3rru1",
-    "hosts": [
-      "KCL Tech Events"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:02.785614"
-  },
-  {
-    "name": "Build with ASI:One: Fetch.ai x UCL DSS x CSS",
-    "date": "2026-12-02T17:00:00.000Z",
-    "end_date": "2026-12-02T19:00:00.000Z",
-    "location": "1-19 Torrington Pl, London WC1E 7HB, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/3jhbqh21",
-    "hosts": [
-      "UCL Computer Science Society",
-      "Fetch.ai Innovation Lab"
-    ],
-    "attendee_count": 89,
-    "scraped_date": "2026-12-02T00:52:07.246461"
-  },
-  {
-    "name": "Building for the Ummah: Baian.ai",
-    "date": "2026-12-02T18:00:00.000Z",
-    "end_date": "2026-12-02T19:30:00.000Z",
-    "location": "Roberts Building, London WC1E 7JE, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/45r92ueo",
-    "hosts": [
-      "UCL ISoc Tech"
-    ],
-    "attendee_count": 19,
-    "scraped_date": "2026-12-02T00:52:02.785678"
-  },
-  {
-    "name": "Build Your API to the Physical World: Vision AI Agent Night + Win a Prize",
-    "date": "2026-12-02T18:00:00.000Z",
-    "end_date": "2026-12-02T20:30:00.000Z",
-    "location": "The George & Vulture, 63 Pitfield St, London N1 6BU, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/4je68w8f",
-    "hosts": [
-      "Viso Now"
-    ],
-    "attendee_count": 28,
-    "scraped_date": "2026-12-02T00:52:07.246481"
-  },
-  {
-    "name": "Claude Code Curious: 1 year anniversary 🎉",
-    "date": "2026-12-02T18:00:00.000Z",
-    "end_date": "2026-12-02T21:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/ccc-1year",
-    "hosts": [
-      "Max Tatton-Brown"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246493"
-  },
-  {
-    "name": "Conversations in the AI era | Builder Community Meetup",
-    "date": "2026-12-02T18:00:00.000Z",
-    "end_date": "2026-12-02T21:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/9xwcwwxz",
-    "hosts": [
-      "Ryan Britnell",
-      "Speechmatics",
-      "Voice AI Space Events"
-    ],
-    "attendee_count": 223,
-    "scraped_date": "2026-12-02T00:52:07.246510"
-  },
-  {
-    "name": "Behind the Build: AI Demo night",
-    "date": "2026-12-02T18:30:00.000Z",
-    "end_date": "2026-12-02T21:00:00.000Z",
-    "location": "Techspace Goswell Road, 140 Goswell Rd., London EC1V 7DY, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/n0gogxsw",
-    "hosts": [
-      "Yasmin Chalmers"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246529"
-  },
-  {
     "name": "Adornment Physics: Hackathon in a Church",
     "date": "2026-12-03T17:00:00.000Z",
     "end_date": "2026-12-04T22:00:00.000Z",
@@ -129,7 +14,7 @@
       "Khalil Ismail"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:02.785741"
+    "scraped_date": "2026-12-03T06:00:22.256826"
   },
   {
     "name": "Inside the Hedge Fund: Building Tech at Capula",
@@ -142,8 +27,8 @@
     "is_virtual": false,
     "url": "https://lu.ma/bpyk1ku0",
     "hosts": [],
-    "attendee_count": 53,
-    "scraped_date": "2026-12-02T00:52:02.785766"
+    "attendee_count": 65,
+    "scraped_date": "2026-12-03T06:00:22.256851"
   },
   {
     "name": "London | Claude x Okta Developer: Build Enterprise-Ready MCP for AI Agents",
@@ -161,7 +46,7 @@
       "Zahwah Jameel"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246558"
+    "scraped_date": "2026-12-03T06:00:27.938361"
   },
   {
     "name": "Creative Block: Winter Builds",
@@ -187,7 +72,7 @@
       "Sally L"
     ],
     "attendee_count": 250,
-    "scraped_date": "2026-12-02T00:52:02.785782"
+    "scraped_date": "2026-12-03T06:00:22.256888"
   },
   {
     "name": "UCL Entrepreneurs Hack Sprint: Fix London",
@@ -204,7 +89,7 @@
       "Owen Yan"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:02.785806"
+    "scraped_date": "2026-12-03T06:00:22.256917"
   },
   {
     "name": "Circle of Kurds: The Exit Code",
@@ -221,7 +106,7 @@
       "Shad"
     ],
     "attendee_count": 12,
-    "scraped_date": "2026-12-02T00:52:07.246602"
+    "scraped_date": "2026-12-03T06:00:27.938425"
   },
   {
     "name": "MedTech Hackathon",
@@ -238,7 +123,7 @@
       "Catherine Drescher"
     ],
     "attendee_count": 11,
-    "scraped_date": "2026-12-02T00:52:02.785840"
+    "scraped_date": "2026-12-03T06:00:22.256948"
   },
   {
     "name": "AI for Growth London: Build Your Demand Plan for 2027",
@@ -254,7 +139,7 @@
       "Bart Kowalczyk"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246614"
+    "scraped_date": "2026-12-03T06:00:27.938439"
   },
   {
     "name": "Charity Tools Hack Day #1",
@@ -272,8 +157,8 @@
       "Edward Saperia",
       "Noam"
     ],
-    "attendee_count": 84,
-    "scraped_date": "2026-12-02T00:52:02.785861"
+    "attendee_count": 88,
+    "scraped_date": "2026-12-03T06:00:22.256964"
   },
   {
     "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
@@ -292,10 +177,11 @@
       "Istiaq Abdullah",
       "Darshan Chheda",
       "Bulut Yazgan",
-      "Gabriel"
+      "Gabriel",
+      "Kickstart Global"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246660"
+    "scraped_date": "2026-12-03T06:00:27.938453"
   },
   {
     "name": "Wellness Hackathon: Build AI That Makes People Feel Better",
@@ -311,7 +197,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246671"
+    "scraped_date": "2026-12-03T06:00:27.938461"
   },
   {
     "name": "Gaming Hack: Play with Purposes",
@@ -330,6 +216,59 @@
       "Manus Community"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-02T00:52:07.246687"
+    "scraped_date": "2026-12-03T06:00:27.938477"
+  },
+  {
+    "name": "AI Pilled [Builder] #05 & Festive Mixer",
+    "date": "2026-12-07T18:00:00.000Z",
+    "end_date": "2026-12-07T21:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/tuuzhv0n",
+    "hosts": [
+      "Yiran Qin",
+      "Nuan Zhang"
+    ],
+    "attendee_count": 71,
+    "scraped_date": "2026-12-03T06:00:27.938493"
+  },
+  {
+    "name": "Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London",
+    "date": "2026-12-08T18:00:00.000Z",
+    "end_date": "2026-12-08T21:00:00.000Z",
+    "location": "The Jellicoe, 5 Beaconsfield St, London N1C 4EW, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/town-n687",
+    "hosts": [
+      "Ellie",
+      "Ofer Shayo"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-03T06:00:27.938532"
+  },
+  {
+    "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
+    "date": "2026-12-08T18:30:00.000Z",
+    "end_date": "2026-12-08T21:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/v3mramua",
+    "hosts": [
+      "David Fogel",
+      "Yael Golan",
+      "Ofri Ben-Porat",
+      "Zehava Avior"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-03T06:00:22.257019"
   }
 ]
