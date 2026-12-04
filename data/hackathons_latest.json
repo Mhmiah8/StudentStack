@@ -1,117 +1,8 @@
 [
   {
-    "name": "Adornment Physics: Hackathon in a Church",
-    "date": "2026-12-03T17:00:00.000Z",
-    "end_date": "2026-12-04T22:00:00.000Z",
-    "location": "St Giles in the Fields, Churchyard 60, St. Giles in the Fields Church, 60 St Giles High St, London WC2H 8LG, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/12zicsyw",
-    "hosts": [
-      "Jude Taylor",
-      "Khalil Ismail"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:22.256826"
-  },
-  {
-    "name": "Inside the Hedge Fund: Building Tech at Capula",
-    "date": "2026-12-03T17:00:00.000Z",
-    "end_date": "2026-12-03T20:00:00.000Z",
-    "location": "Roberts Building, London WC1E 7JE, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/bpyk1ku0",
-    "hosts": [],
-    "attendee_count": 65,
-    "scraped_date": "2026-12-03T06:00:22.256851"
-  },
-  {
-    "name": "London | Claude x Okta Developer: Build Enterprise-Ready MCP for AI Agents",
-    "date": "2026-12-03T17:00:00.000Z",
-    "end_date": "2026-12-03T20:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/claude-d7ud",
-    "hosts": [
-      "Thomas Beckley",
-      "Sohail Pathan",
-      "Zahwah Jameel"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:27.938361"
-  },
-  {
-    "name": "Creative Block: Winter Builds",
-    "date": "2026-12-03T18:00:00.000Z",
-    "end_date": "2026-12-03T21:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/creativeblock-winterbuilds",
-    "hosts": [
-      "Brendan Rodgers",
-      "Faisa Mohamed",
-      "Alex Antoszek",
-      "Tem",
-      "Simon (Better Creating)",
-      "Jean-Baptiste Rogé",
-      "Lou Attal",
-      "Grant Mitchell",
-      "StJohn Smythe",
-      "Liz Vowal",
-      "Sally L"
-    ],
-    "attendee_count": 250,
-    "scraped_date": "2026-12-03T06:00:22.256888"
-  },
-  {
-    "name": "UCL Entrepreneurs Hack Sprint: Fix London",
-    "date": "2026-12-03T18:00:00.000Z",
-    "end_date": "2026-12-03T20:00:00.000Z",
-    "location": "Jevons Lecture Theatre, B20, 30 Gordon St, London WC1H 0AX, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/39n852c6",
-    "hosts": [
-      "Rehaan Arora",
-      "Owen Yan"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:22.256917"
-  },
-  {
-    "name": "Circle of Kurds: The Exit Code",
-    "date": "2026-12-03T19:00:00.000Z",
-    "end_date": "2026-12-03T21:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/6k9yfu3x",
-    "hosts": [
-      "Arie Hawazie",
-      "Shad"
-    ],
-    "attendee_count": 12,
-    "scraped_date": "2026-12-03T06:00:27.938425"
-  },
-  {
     "name": "MedTech Hackathon",
-    "date": "2026-12-04T09:00:00.000Z",
-    "end_date": "2026-12-04T17:00:00.000Z",
+    "date": "2026-12-04T09:30:00.000Z",
+    "end_date": "2026-12-04T17:30:00.000Z",
     "location": "QMUL School of Law, 335 Mile End Rd, Bethnal Green, London E1 4NT, UK",
     "city": "London",
     "country": "United Kingdom",
@@ -123,7 +14,7 @@
       "Catherine Drescher"
     ],
     "attendee_count": 11,
-    "scraped_date": "2026-12-03T06:00:22.256948"
+    "scraped_date": "2026-12-04T06:40:56.109439"
   },
   {
     "name": "AI for Growth London: Build Your Demand Plan for 2027",
@@ -139,7 +30,7 @@
       "Bart Kowalczyk"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:27.938439"
+    "scraped_date": "2026-12-04T06:41:00.897954"
   },
   {
     "name": "Charity Tools Hack Day #1",
@@ -157,8 +48,8 @@
       "Edward Saperia",
       "Noam"
     ],
-    "attendee_count": 88,
-    "scraped_date": "2026-12-03T06:00:22.256964"
+    "attendee_count": 96,
+    "scraped_date": "2026-12-04T06:40:56.109472"
   },
   {
     "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
@@ -181,7 +72,7 @@
       "Kickstart Global"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:27.938453"
+    "scraped_date": "2026-12-04T06:41:00.897994"
   },
   {
     "name": "Wellness Hackathon: Build AI That Makes People Feel Better",
@@ -197,7 +88,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:27.938461"
+    "scraped_date": "2026-12-04T06:41:00.898005"
   },
   {
     "name": "Gaming Hack: Play with Purposes",
@@ -216,7 +107,25 @@
       "Manus Community"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:27.938477"
+    "scraped_date": "2026-12-04T06:41:00.898025"
+  },
+  {
+    "name": "HackWimbledon December #1",
+    "date": "2026-12-06T12:00:00.000Z",
+    "end_date": "2026-12-06T16:00:00.000Z",
+    "location": "Wimbletech, Wimbledon Hill Rd, London SW19 7NB, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/5s39qz3l",
+    "hosts": [
+      "Bazza",
+      "Neil Lambeth",
+      "Andy Piper"
+    ],
+    "attendee_count": 3,
+    "scraped_date": "2026-12-04T06:40:56.109517"
   },
   {
     "name": "AI Pilled [Builder] #05 & Festive Mixer",
@@ -233,7 +142,7 @@
       "Nuan Zhang"
     ],
     "attendee_count": 71,
-    "scraped_date": "2026-12-03T06:00:27.938493"
+    "scraped_date": "2026-12-04T06:41:00.898045"
   },
   {
     "name": "Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London",
@@ -250,7 +159,7 @@
       "Ofer Shayo"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:27.938532"
+    "scraped_date": "2026-12-04T06:41:00.898097"
   },
   {
     "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
@@ -269,6 +178,22 @@
       "Zehava Avior"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-03T06:00:22.257019"
+    "scraped_date": "2026-12-04T06:40:56.109572"
+  },
+  {
+    "name": "Build Your First Onchain App: Prompts + Building with Arc Studio",
+    "date": "2026-12-09T18:30:00.000Z",
+    "end_date": "2026-12-09T21:30:00.000Z",
+    "location": "Encode Hub, 41 Pitfield St, London N1 6DA, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/encode-lqt2",
+    "hosts": [
+      "Encode Club"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-04T06:41:00.898146"
   }
 ]
