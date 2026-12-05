@@ -1,96 +1,5 @@
 [
   {
-    "name": "MedTech Hackathon",
-    "date": "2026-12-04T09:30:00.000Z",
-    "end_date": "2026-12-04T17:30:00.000Z",
-    "location": "QMUL School of Law, 335 Mile End Rd, Bethnal Green, London E1 4NT, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/jpwi3o4h",
-    "hosts": [
-      "Christopher Chapman",
-      "Catherine Drescher"
-    ],
-    "attendee_count": 11,
-    "scraped_date": "2026-12-04T06:40:56.109439"
-  },
-  {
-    "name": "AI for Growth London: Build Your Demand Plan for 2027",
-    "date": "2026-12-04T10:00:00.000Z",
-    "end_date": "2026-12-04T12:30:00.000Z",
-    "location": "Cofoundry Space, 179 Tottenham Ct Rd, London W1T 7NZ, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/css9jg4e",
-    "hosts": [
-      "Bart Kowalczyk"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:41:00.897954"
-  },
-  {
-    "name": "Charity Tools Hack Day #1",
-    "date": "2026-12-04T10:30:00.000Z",
-    "end_date": "2026-12-04T16:30:00.000Z",
-    "location": "Newspeak House, 133 Bethnal Grn Rd, London E2 7DG, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/o0nte22k",
-    "hosts": [
-      "Bobi",
-      "Peyman Owladi",
-      "Edward Saperia",
-      "Noam"
-    ],
-    "attendee_count": 96,
-    "scraped_date": "2026-12-04T06:40:56.109472"
-  },
-  {
-    "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
-    "date": "2026-12-05T09:30:00.000Z",
-    "end_date": "2026-12-05T17:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/jl7wx52x",
-    "hosts": [
-      "Sammi Teki",
-      "Louis Le",
-      "Devin",
-      "Istiaq Abdullah",
-      "Darshan Chheda",
-      "Bulut Yazgan",
-      "Gabriel",
-      "Kickstart Global"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:41:00.897994"
-  },
-  {
-    "name": "Wellness Hackathon: Build AI That Makes People Feel Better",
-    "date": "2026-12-05T10:00:00.000Z",
-    "end_date": "2026-12-05T19:00:00.000Z",
-    "location": "Encode Hub, 41 Pitfield St, London N1 6DA, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/encode-4ntf",
-    "hosts": [
-      "Encode Club"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:41:00.898005"
-  },
-  {
     "name": "Gaming Hack: Play with Purposes",
     "date": "2026-12-06T09:30:00.000Z",
     "end_date": "2026-12-06T18:00:00.000Z",
@@ -107,7 +16,7 @@
       "Manus Community"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:41:00.898025"
+    "scraped_date": "2026-12-05T15:00:10.250656"
   },
   {
     "name": "HackWimbledon December #1",
@@ -124,8 +33,8 @@
       "Neil Lambeth",
       "Andy Piper"
     ],
-    "attendee_count": 3,
-    "scraped_date": "2026-12-04T06:40:56.109517"
+    "attendee_count": 4,
+    "scraped_date": "2026-12-05T15:00:04.954687"
   },
   {
     "name": "AI Pilled [Builder] #05 & Festive Mixer",
@@ -141,8 +50,8 @@
       "Yiran Qin",
       "Nuan Zhang"
     ],
-    "attendee_count": 71,
-    "scraped_date": "2026-12-04T06:41:00.898045"
+    "attendee_count": 69,
+    "scraped_date": "2026-12-05T15:00:10.250684"
   },
   {
     "name": "Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London",
@@ -159,7 +68,7 @@
       "Ofer Shayo"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:41:00.898097"
+    "scraped_date": "2026-12-05T15:00:10.250726"
   },
   {
     "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
@@ -178,7 +87,44 @@
       "Zehava Avior"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:40:56.109572"
+    "scraped_date": "2026-12-05T15:00:04.954749"
+  },
+  {
+    "name": "Building Again: An Event For Second Time Founder's",
+    "date": "2026-12-09T17:30:00.000Z",
+    "end_date": "2026-12-09T21:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/av5llsy4",
+    "hosts": [
+      "Jay Radia",
+      "Meelan Radia",
+      "Akhil Vaswani (Blissgrowth)"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-05T15:00:04.954802"
+  },
+  {
+    "name": "Grand Rounds Founders' Club🍸 x BuildHer",
+    "date": "2026-12-09T18:00:00.000Z",
+    "end_date": "2026-12-09T22:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/mxmceuqc",
+    "hosts": [
+      "Jane Vyshnova",
+      "BuildHer Labs",
+      "Jake Jones",
+      "Charlotte Johnson"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-05T15:00:04.954819"
   },
   {
     "name": "Build Your First Onchain App: Prompts + Building with Arc Studio",
@@ -194,6 +140,98 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-04T06:41:00.898146"
+    "scraped_date": "2026-12-05T15:00:10.250768"
+  },
+  {
+    "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
+    "date": "2026-12-09T20:00:00.000Z",
+    "end_date": "2026-12-10T00:00:00.000Z",
+    "location": "Imperial College London, Exhibition Rd, South Kensington, London SW7 2AZ, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/jnc6wygu",
+    "hosts": [
+      "Hector Laine",
+      "Anya Sultan",
+      "Imperial Entrepreneurs",
+      "Magnus Bruce"
+    ],
+    "attendee_count": 89,
+    "scraped_date": "2026-12-05T15:00:04.954834"
+  },
+  {
+    "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
+    "date": "2026-12-10T17:45:00.000Z",
+    "end_date": "2026-12-10T21:00:00.000Z",
+    "location": "103 Farringdon Rd, London EC1R 3BS, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/0evozlzw",
+    "hosts": [
+      "Jake Kitchiner",
+      "Chris Peters"
+    ],
+    "attendee_count": 25,
+    "scraped_date": "2026-12-05T15:00:10.250797"
+  },
+  {
+    "name": "Kestrl X QMIFS: Building The Muslim Revolut",
+    "date": "2026-12-10T18:00:00.000Z",
+    "end_date": "2026-12-10T20:00:00.000Z",
+    "location": "Queen Mary University of London, 327 Mile End Rd, Bethnal Green, London E1 4NS, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/pz58b164",
+    "hosts": [
+      "Queen Mary Islamic Finance Society",
+      "Yusuf Mortuza",
+      "Syeda Aaisha Masroor",
+      "Mahjabin",
+      "Ishaaq"
+    ],
+    "attendee_count": 22,
+    "scraped_date": "2026-12-05T15:00:04.954848"
+  },
+  {
+    "name": "Disrupt the Ordinary Hackathon",
+    "date": "2026-12-10T18:00:00.000Z",
+    "end_date": "2026-12-10T21:00:00.000Z",
+    "location": "Civo Tech Junction, First Floor, 32-37 Cowper St, London EC2A 4AW, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/c8iyop9v",
+    "hosts": [
+      "Ayush Patel"
+    ],
+    "attendee_count": 57,
+    "scraped_date": "2026-12-05T15:00:10.250805"
+  },
+  {
+    "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
+    "date": "2026-12-10T18:00:00.000Z",
+    "end_date": "2026-12-10T22:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/exe-xnj5",
+    "hosts": [
+      "Jana Iris",
+      "Common Magic",
+      "Jack Bridger",
+      "Rami AH",
+      "Charlie Ward"
+    ],
+    "attendee_count": 122,
+    "scraped_date": "2026-12-05T15:00:10.250814"
   }
 ]
