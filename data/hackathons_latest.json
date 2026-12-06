@@ -1,42 +1,5 @@
 [
   {
-    "name": "Gaming Hack: Play with Purposes",
-    "date": "2026-12-06T09:30:00.000Z",
-    "end_date": "2026-12-06T18:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/eh93qaxe",
-    "hosts": [
-      "Nicole Jiang",
-      "Alma Ullén",
-      "Claudia Maggi",
-      "Manus Community"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-05T15:00:10.250656"
-  },
-  {
-    "name": "HackWimbledon December #1",
-    "date": "2026-12-06T12:00:00.000Z",
-    "end_date": "2026-12-06T16:00:00.000Z",
-    "location": "Wimbletech, Wimbledon Hill Rd, London SW19 7NB, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/5s39qz3l",
-    "hosts": [
-      "Bazza",
-      "Neil Lambeth",
-      "Andy Piper"
-    ],
-    "attendee_count": 4,
-    "scraped_date": "2026-12-05T15:00:04.954687"
-  },
-  {
     "name": "AI Pilled [Builder] #05 & Festive Mixer",
     "date": "2026-12-07T18:00:00.000Z",
     "end_date": "2026-12-07T21:30:00.000Z",
@@ -50,8 +13,8 @@
       "Yiran Qin",
       "Nuan Zhang"
     ],
-    "attendee_count": 69,
-    "scraped_date": "2026-12-05T15:00:10.250684"
+    "attendee_count": 68,
+    "scraped_date": "2026-12-06T14:59:51.170378"
   },
   {
     "name": "Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London",
@@ -68,7 +31,7 @@
       "Ofer Shayo"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-05T15:00:10.250726"
+    "scraped_date": "2026-12-06T14:59:51.170434"
   },
   {
     "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
@@ -87,7 +50,7 @@
       "Zehava Avior"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-05T15:00:04.954749"
+    "scraped_date": "2026-12-06T14:59:46.435053"
   },
   {
     "name": "Building Again: An Event For Second Time Founder's",
@@ -105,7 +68,7 @@
       "Akhil Vaswani (Blissgrowth)"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-05T15:00:04.954802"
+    "scraped_date": "2026-12-06T14:59:46.435139"
   },
   {
     "name": "Grand Rounds Founders' Club🍸 x BuildHer",
@@ -124,7 +87,7 @@
       "Charlotte Johnson"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-05T15:00:04.954819"
+    "scraped_date": "2026-12-06T14:59:46.435157"
   },
   {
     "name": "Build Your First Onchain App: Prompts + Building with Arc Studio",
@@ -140,7 +103,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-05T15:00:10.250768"
+    "scraped_date": "2026-12-06T14:59:51.170481"
   },
   {
     "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
@@ -158,8 +121,8 @@
       "Imperial Entrepreneurs",
       "Magnus Bruce"
     ],
-    "attendee_count": 89,
-    "scraped_date": "2026-12-05T15:00:04.954834"
+    "attendee_count": 105,
+    "scraped_date": "2026-12-06T14:59:46.435176"
   },
   {
     "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
@@ -176,7 +139,7 @@
       "Chris Peters"
     ],
     "attendee_count": 25,
-    "scraped_date": "2026-12-05T15:00:10.250797"
+    "scraped_date": "2026-12-06T14:59:51.170510"
   },
   {
     "name": "Kestrl X QMIFS: Building The Muslim Revolut",
@@ -195,8 +158,8 @@
       "Mahjabin",
       "Ishaaq"
     ],
-    "attendee_count": 22,
-    "scraped_date": "2026-12-05T15:00:04.954848"
+    "attendee_count": 24,
+    "scraped_date": "2026-12-06T14:59:46.435191"
   },
   {
     "name": "Disrupt the Ordinary Hackathon",
@@ -211,8 +174,8 @@
     "hosts": [
       "Ayush Patel"
     ],
-    "attendee_count": 57,
-    "scraped_date": "2026-12-05T15:00:10.250805"
+    "attendee_count": 56,
+    "scraped_date": "2026-12-06T14:59:51.170519"
   },
   {
     "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
@@ -231,7 +194,7 @@
       "Rami AH",
       "Charlie Ward"
     ],
-    "attendee_count": 122,
-    "scraped_date": "2026-12-05T15:00:10.250814"
+    "attendee_count": 124,
+    "scraped_date": "2026-12-06T14:59:51.170528"
   }
 ]
