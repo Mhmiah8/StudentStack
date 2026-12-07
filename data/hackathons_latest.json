@@ -1,22 +1,5 @@
 [
   {
-    "name": "AI Pilled [Builder] #05 & Festive Mixer",
-    "date": "2026-12-07T18:00:00.000Z",
-    "end_date": "2026-12-07T21:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/tuuzhv0n",
-    "hosts": [
-      "Yiran Qin",
-      "Nuan Zhang"
-    ],
-    "attendee_count": 68,
-    "scraped_date": "2026-12-06T14:59:51.170378"
-  },
-  {
     "name": "Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London",
     "date": "2026-12-08T18:00:00.000Z",
     "end_date": "2026-12-08T21:00:00.000Z",
@@ -31,7 +14,7 @@
       "Ofer Shayo"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-06T14:59:51.170434"
+    "scraped_date": "2026-12-07T18:05:13.254703"
   },
   {
     "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
@@ -50,7 +33,43 @@
       "Zehava Avior"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-06T14:59:46.435053"
+    "scraped_date": "2026-12-07T18:05:08.429830"
+  },
+  {
+    "name": "Code of Law: The Legal Tech Hackathon",
+    "date": "2026-12-09T16:00:00.000Z",
+    "end_date": "2026-12-09T20:30:00.000Z",
+    "location": "UCL Main Campus, Gower St, London WC1E 6AE, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/oko4brzp",
+    "hosts": [
+      "Aarnav Agarwal",
+      "Reema Askar",
+      "Grace Sadan",
+      "Thomas Robinson-Kronrod",
+      "Manny"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-07T18:05:08.429892"
+  },
+  {
+    "name": "Build a Game w/JavaFX #4: Your World, Your Rules",
+    "date": "2026-12-09T17:00:00.000Z",
+    "end_date": "2026-12-09T19:00:00.000Z",
+    "location": "Bush House, 30 Aldwych, London WC2B 4BG, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/gf5kahu7",
+    "hosts": [
+      "KCL Tech Events"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-07T18:05:08.429911"
   },
   {
     "name": "Building Again: An Event For Second Time Founder's",
@@ -68,7 +87,7 @@
       "Akhil Vaswani (Blissgrowth)"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-06T14:59:46.435139"
+    "scraped_date": "2026-12-07T18:05:08.429925"
   },
   {
     "name": "Grand Rounds Founders' Club🍸 x BuildHer",
@@ -87,7 +106,7 @@
       "Charlotte Johnson"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-06T14:59:46.435157"
+    "scraped_date": "2026-12-07T18:05:08.429939"
   },
   {
     "name": "Build Your First Onchain App: Prompts + Building with Arc Studio",
@@ -103,7 +122,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-06T14:59:51.170481"
+    "scraped_date": "2026-12-07T18:05:13.254761"
   },
   {
     "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
@@ -121,8 +140,8 @@
       "Imperial Entrepreneurs",
       "Magnus Bruce"
     ],
-    "attendee_count": 105,
-    "scraped_date": "2026-12-06T14:59:46.435176"
+    "attendee_count": 116,
+    "scraped_date": "2026-12-07T18:05:08.429956"
   },
   {
     "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
@@ -138,8 +157,8 @@
       "Jake Kitchiner",
       "Chris Peters"
     ],
-    "attendee_count": 25,
-    "scraped_date": "2026-12-06T14:59:51.170510"
+    "attendee_count": 28,
+    "scraped_date": "2026-12-07T18:05:13.254792"
   },
   {
     "name": "Kestrl X QMIFS: Building The Muslim Revolut",
@@ -158,8 +177,8 @@
       "Mahjabin",
       "Ishaaq"
     ],
-    "attendee_count": 24,
-    "scraped_date": "2026-12-06T14:59:46.435191"
+    "attendee_count": 30,
+    "scraped_date": "2026-12-07T18:05:08.429970"
   },
   {
     "name": "Disrupt the Ordinary Hackathon",
@@ -174,8 +193,8 @@
     "hosts": [
       "Ayush Patel"
     ],
-    "attendee_count": 56,
-    "scraped_date": "2026-12-06T14:59:51.170519"
+    "attendee_count": 55,
+    "scraped_date": "2026-12-07T18:05:13.254803"
   },
   {
     "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
@@ -191,10 +210,9 @@
       "Jana Iris",
       "Common Magic",
       "Jack Bridger",
-      "Rami AH",
       "Charlie Ward"
     ],
-    "attendee_count": 124,
-    "scraped_date": "2026-12-06T14:59:51.170528"
+    "attendee_count": 139,
+    "scraped_date": "2026-12-07T18:05:13.254814"
   }
 ]
