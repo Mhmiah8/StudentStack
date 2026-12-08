@@ -14,7 +14,7 @@
       "Ofer Shayo"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:13.254703"
+    "scraped_date": "2026-12-08T17:30:49.527367"
   },
   {
     "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
@@ -33,7 +33,7 @@
       "Zehava Avior"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:08.429830"
+    "scraped_date": "2026-12-08T17:30:44.213475"
   },
   {
     "name": "Code of Law: The Legal Tech Hackathon",
@@ -53,7 +53,7 @@
       "Manny"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:08.429892"
+    "scraped_date": "2026-12-08T17:30:44.213551"
   },
   {
     "name": "Build a Game w/JavaFX #4: Your World, Your Rules",
@@ -69,7 +69,7 @@
       "KCL Tech Events"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:08.429911"
+    "scraped_date": "2026-12-08T17:30:44.213573"
   },
   {
     "name": "Building Again: An Event For Second Time Founder's",
@@ -87,7 +87,7 @@
       "Akhil Vaswani (Blissgrowth)"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:08.429925"
+    "scraped_date": "2026-12-08T17:30:44.213590"
   },
   {
     "name": "Grand Rounds Founders' Club🍸 x BuildHer",
@@ -106,7 +106,7 @@
       "Charlotte Johnson"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:08.429939"
+    "scraped_date": "2026-12-08T17:30:44.213614"
   },
   {
     "name": "Build Your First Onchain App: Prompts + Building with Arc Studio",
@@ -122,7 +122,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-07T18:05:13.254761"
+    "scraped_date": "2026-12-08T17:30:49.527459"
   },
   {
     "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
@@ -140,8 +140,8 @@
       "Imperial Entrepreneurs",
       "Magnus Bruce"
     ],
-    "attendee_count": 116,
-    "scraped_date": "2026-12-07T18:05:08.429956"
+    "attendee_count": 113,
+    "scraped_date": "2026-12-08T17:30:44.213637"
   },
   {
     "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
@@ -158,7 +158,7 @@
       "Chris Peters"
     ],
     "attendee_count": 28,
-    "scraped_date": "2026-12-07T18:05:13.254792"
+    "scraped_date": "2026-12-08T17:30:49.527507"
   },
   {
     "name": "Kestrl X QMIFS: Building The Muslim Revolut",
@@ -177,8 +177,8 @@
       "Mahjabin",
       "Ishaaq"
     ],
-    "attendee_count": 30,
-    "scraped_date": "2026-12-07T18:05:08.429970"
+    "attendee_count": 34,
+    "scraped_date": "2026-12-08T17:30:44.213660"
   },
   {
     "name": "Disrupt the Ordinary Hackathon",
@@ -194,7 +194,7 @@
       "Ayush Patel"
     ],
     "attendee_count": 55,
-    "scraped_date": "2026-12-07T18:05:13.254803"
+    "scraped_date": "2026-12-08T17:30:49.527521"
   },
   {
     "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
@@ -212,7 +212,64 @@
       "Jack Bridger",
       "Charlie Ward"
     ],
-    "attendee_count": 139,
-    "scraped_date": "2026-12-07T18:05:13.254814"
+    "attendee_count": 145,
+    "scraped_date": "2026-12-08T17:30:49.527533"
+  },
+  {
+    "name": "Hack the Heck: AI Hacking Hackathon",
+    "date": "2026-12-11T17:00:00.000Z",
+    "end_date": "2026-12-11T22:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/woinor1c",
+    "hosts": [
+      "Sumaiya Hossain",
+      "Paul Price",
+      "Antler in the UK"
+    ],
+    "attendee_count": 133,
+    "scraped_date": "2026-12-08T17:30:49.527569"
+  },
+  {
+    "name": "ApprenticeHack Winter Build Night",
+    "date": "2026-12-11T17:30:00.000Z",
+    "end_date": "2026-12-11T22:30:00.000Z",
+    "location": "Halkin - 1-2 Paris Garden, 1-2 Paris Garden, London SE1 8ND, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/tz3nxtub",
+    "hosts": [
+      "ApprenticeHack",
+      "Caden Cheong",
+      "Mo Maygi",
+      "Sam O"
+    ],
+    "attendee_count": 52,
+    "scraped_date": "2026-12-08T17:30:44.213701"
+  },
+  {
+    "name": "Orchestra Hackathon",
+    "date": "2026-12-12T09:00:00.000Z",
+    "end_date": "2026-12-12T21:00:00.000Z",
+    "location": "Entrepreneurs First, Shoreditch Exchange, Senna Building, Gorsuch Pl, London E2 8JF, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/qga6hf4t",
+    "hosts": [
+      "Arif Ismail Bayrak",
+      "Kerem Ozkefeli",
+      "Doruk Ustay",
+      "Modal",
+      "Natalie Chan"
+    ],
+    "attendee_count": 87,
+    "scraped_date": "2026-12-08T17:30:49.527584"
   }
 ]
