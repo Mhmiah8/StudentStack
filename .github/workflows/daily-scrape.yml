@@ -28,7 +28,6 @@ jobs:
 
       - name: Run Trackr scraper
         env:
-          TRACKR_SEASON: ${{ vars.TRACKR_SEASON || '' }}
           TRACKR_REGION: ${{ vars.TRACKR_REGION || 'UK' }}
           TRACKR_INDUSTRY: ${{ vars.TRACKR_INDUSTRY || 'Tech' }}
           TRACKR_API_URL: ${{ vars.TRACKR_API_URL || 'https://api.the-trackr.com/programmes' }}
