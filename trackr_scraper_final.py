@@ -156,9 +156,55 @@ def pick_recent_jobs(jobs, limit=3):
     return selected
 
 
+def extract_job_list(payload):
+    """Return the list of programmes from a Trackr API response.
+
+    The API used to return a bare list. It now wraps results in an object,
+    so take the first list of objects found under a known or any key.
+    """
+    if isinstance(payload, list):
+        return [item for item in payload if isinstance(item, dict)]
+    if isinstance(payload, dict):
+        for key in ("data", "programmes", "programs", "items", "results", "jobs"):
+            value = payload.get(key)
+            if isinstance(value, list):
+                return [item for item in value if isinstance(item, dict)]
+            if isinstance(value, dict):
+                nested = extract_job_list(value)
+                if nested:
+                    return nested
+        for value in payload.values():
+            if isinstance(value, list) and value and isinstance(value[0], dict):
+                return value
+        print(f"Unrecognised Trackr response shape, keys: {list(payload.keys())[:10]}")
+    return []
+
+
+# Trackr renamed its industries (e.g. "Technology" is now "Tech").
+INDUSTRY_ALIASES = {"technology": "Tech"}
+
+
+def normalise_industry(value):
+    return INDUSTRY_ALIASES.get(value.strip().lower(), value.strip())
+
+
+def default_season(now_utc=None):
+    """Trackr labels each recruiting cycle by the year roles start.
+
+    Applications for next year's roles open over the summer, so from June
+    onwards the current cycle is next year's season.
+    """
+    now_utc = now_utc or datetime.now(timezone.utc)
+    return str(now_utc.year + 1 if now_utc.month >= 6 else now_utc.year)
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description="Trackr jobs scraper")
-    parser.add_argument("--season", default=env_str("TRACKR_SEASON", "2026"), help="Season year (default: 2026)")
+    parser.add_argument(
+        "--season",
+        default=env_str("TRACKR_SEASON", ""),
+        help="Season year (default: the current recruiting cycle)",
+    )
 
     category_group = parser.add_mutually_exclusive_group()
     category_group.add_argument("--all", action="store_true", help="Fetch all categories")
@@ -174,13 +220,13 @@ class TrackrScraper:
     def __init__(self):
         self.api_url = env_str("TRACKR_API_URL", "https://api.the-trackr.com/programmes")
         self.region = env_str("TRACKR_REGION", "UK")
-        self.industry = env_str("TRACKR_INDUSTRY", "Technology")
+        self.industry = normalise_industry(env_str("TRACKR_INDUSTRY", "Tech"))
         self.request_timeout_seconds = env_int("TRACKR_TIMEOUT_SECONDS", 30)
         self.request_interval_seconds = env_float("TRACKR_REQUEST_INTERVAL_SECONDS", 2)
         self.headers = {
             'User-Agent': env_str('TRACKR_USER_AGENT', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'),
             'Accept': 'application/json',
-            'Referer': env_str('TRACKR_REFERER', 'https://app.the-trackr.com/uk-technology/summer-internships')
+            'Referer': env_str('TRACKR_REFERER', 'https://app.the-trackr.com/uk-tech/graduate-programmes')
         }
 
     def get_existing_scraped_dates(self):
@@ -247,7 +293,7 @@ class TrackrScraper:
             )
             
             if response.status_code == 200:
-                jobs = response.json()
+                jobs = extract_job_list(response.json())
                 
                 # Clean and format the data
                 formatted_jobs = []
@@ -290,7 +336,7 @@ class TrackrScraper:
                 print(f"Found {len(formatted_jobs)} jobs in {category_type}")
                 return formatted_jobs
             else:
-                print(f"Failed with status {response.status_code}")
+                print(f"Failed with status {response.status_code}: {response.text[:200]}")
                 return []
                 
         except Exception as e:
@@ -392,7 +438,8 @@ def main():
     scraper = TrackrScraper()
     existing_scraped_dates = scraper.get_existing_scraped_dates()
     
-    season = (args.season or env_str("TRACKR_SEASON", "2026")).strip() or "2026"
+    season = (args.season or env_str("TRACKR_SEASON", "")).strip() or default_season()
+    print(f"Season: {season}")
 
     if args.all:
         choice = "1"
