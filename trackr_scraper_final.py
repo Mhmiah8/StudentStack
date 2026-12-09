@@ -156,6 +156,30 @@ def pick_recent_jobs(jobs, limit=3):
     return selected
 
 
+def extract_job_list(payload):
+    """Return the list of programmes from a Trackr API response.
+
+    The API used to return a bare list. It now wraps results in an object,
+    so take the first list of objects found under a known or any key.
+    """
+    if isinstance(payload, list):
+        return [item for item in payload if isinstance(item, dict)]
+    if isinstance(payload, dict):
+        for key in ("data", "programmes", "programs", "items", "results", "jobs"):
+            value = payload.get(key)
+            if isinstance(value, list):
+                return [item for item in value if isinstance(item, dict)]
+            if isinstance(value, dict):
+                nested = extract_job_list(value)
+                if nested:
+                    return nested
+        for value in payload.values():
+            if isinstance(value, list) and value and isinstance(value[0], dict):
+                return value
+        print(f"Unrecognised Trackr response shape, keys: {list(payload.keys())[:10]}")
+    return []
+
+
 # Trackr renamed its industries (e.g. "Technology" is now "Tech").
 INDUSTRY_ALIASES = {"technology": "Tech"}
 
@@ -269,7 +293,7 @@ class TrackrScraper:
             )
             
             if response.status_code == 200:
-                jobs = response.json()
+                jobs = extract_job_list(response.json())
                 
                 # Clean and format the data
                 formatted_jobs = []
