@@ -14,10 +14,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -28,7 +28,7 @@ jobs:
 
       - name: Run Trackr scraper
         env:
-          TRACKR_SEASON: ${{ vars.TRACKR_SEASON || '2026' }}
+          TRACKR_SEASON: ${{ vars.TRACKR_SEASON || '' }}
           TRACKR_REGION: ${{ vars.TRACKR_REGION || 'UK' }}
           TRACKR_INDUSTRY: ${{ vars.TRACKR_INDUSTRY || 'Technology' }}
           TRACKR_API_URL: ${{ vars.TRACKR_API_URL || 'https://api.the-trackr.com/programmes' }}
@@ -36,7 +36,7 @@ jobs:
           TRACKR_REQUEST_INTERVAL_SECONDS: ${{ vars.TRACKR_REQUEST_INTERVAL_SECONDS || '2' }}
           TRACKR_REFERER: ${{ vars.TRACKR_REFERER || 'https://app.the-trackr.com/uk-technology/summer-internships' }}
           TRACKR_USER_AGENT: ${{ vars.TRACKR_USER_AGENT || '' }}
-        run: python trackr_scraper_final.py --all --season "${TRACKR_SEASON}"
+        run: python trackr_scraper_final.py --all
 
       - name: Run Luma scraper
         env:

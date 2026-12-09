@@ -156,9 +156,23 @@ def pick_recent_jobs(jobs, limit=3):
     return selected
 
 
+def default_season(now_utc=None):
+    """Trackr labels each recruiting cycle by the year roles start.
+
+    Applications for next year's roles open over the summer, so from June
+    onwards the current cycle is next year's season.
+    """
+    now_utc = now_utc or datetime.now(timezone.utc)
+    return str(now_utc.year + 1 if now_utc.month >= 6 else now_utc.year)
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description="Trackr jobs scraper")
-    parser.add_argument("--season", default=env_str("TRACKR_SEASON", "2026"), help="Season year (default: 2026)")
+    parser.add_argument(
+        "--season",
+        default=env_str("TRACKR_SEASON", ""),
+        help="Season year (default: the current recruiting cycle)",
+    )
 
     category_group = parser.add_mutually_exclusive_group()
     category_group.add_argument("--all", action="store_true", help="Fetch all categories")
@@ -290,7 +304,7 @@ class TrackrScraper:
                 print(f"Found {len(formatted_jobs)} jobs in {category_type}")
                 return formatted_jobs
             else:
-                print(f"Failed with status {response.status_code}")
+                print(f"Failed with status {response.status_code}: {response.text[:200]}")
                 return []
                 
         except Exception as e:
@@ -392,7 +406,8 @@ def main():
     scraper = TrackrScraper()
     existing_scraped_dates = scraper.get_existing_scraped_dates()
     
-    season = (args.season or env_str("TRACKR_SEASON", "2026")).strip() or "2026"
+    season = (args.season or env_str("TRACKR_SEASON", "")).strip() or default_season()
+    print(f"Season: {season}")
 
     if args.all:
         choice = "1"
