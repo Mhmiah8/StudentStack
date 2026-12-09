@@ -1,24 +1,5 @@
 [
   {
-    "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
-    "date": "2026-12-09T20:00:00.000Z",
-    "end_date": "2026-12-10T00:00:00.000Z",
-    "location": "Imperial College London, Exhibition Rd, South Kensington, London SW7 2AZ, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/jnc6wygu",
-    "hosts": [
-      "Hector Laine",
-      "Anya Sultan",
-      "Imperial Entrepreneurs",
-      "Magnus Bruce"
-    ],
-    "attendee_count": 121,
-    "scraped_date": "2026-12-09T19:48:17.995172"
-  },
-  {
     "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
     "date": "2026-12-10T17:45:00.000Z",
     "end_date": "2026-12-10T21:00:00.000Z",
@@ -33,7 +14,7 @@
       "Chris Peters"
     ],
     "attendee_count": 29,
-    "scraped_date": "2026-12-09T19:48:23.540802"
+    "scraped_date": "2026-12-09T21:35:09.510501"
   },
   {
     "name": "Kestrl X QMIFS: Building The Muslim Revolut",
@@ -53,7 +34,7 @@
       "Ishaaq"
     ],
     "attendee_count": 38,
-    "scraped_date": "2026-12-09T19:48:17.995200"
+    "scraped_date": "2026-12-09T21:35:04.545140"
   },
   {
     "name": "Disrupt the Ordinary Hackathon",
@@ -69,7 +50,7 @@
       "Ayush Patel"
     ],
     "attendee_count": 52,
-    "scraped_date": "2026-12-09T19:48:23.540827"
+    "scraped_date": "2026-12-09T21:35:09.510525"
   },
   {
     "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
@@ -87,8 +68,8 @@
       "Jack Bridger",
       "Charlie Ward"
     ],
-    "attendee_count": 150,
-    "scraped_date": "2026-12-09T19:48:23.540839"
+    "attendee_count": 148,
+    "scraped_date": "2026-12-09T21:35:09.510553"
   },
   {
     "name": "Hack the Heck: AI Hacking Hackathon",
@@ -105,8 +86,8 @@
       "Paul Price",
       "Antler in the UK"
     ],
-    "attendee_count": 133,
-    "scraped_date": "2026-12-09T19:48:23.540870"
+    "attendee_count": 131,
+    "scraped_date": "2026-12-09T21:35:09.510586"
   },
   {
     "name": "ApprenticeHack Winter Build Night",
@@ -125,7 +106,7 @@
       "Sam O"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T19:48:17.995246"
+    "scraped_date": "2026-12-09T21:35:04.545187"
   },
   {
     "name": "Orchestra Hackathon",
@@ -145,7 +126,7 @@
       "Natalie Chan"
     ],
     "attendee_count": 86,
-    "scraped_date": "2026-12-09T19:48:23.540882"
+    "scraped_date": "2026-12-09T21:35:09.510602"
   },
   {
     "name": "Holiday Camera Hack",
@@ -163,7 +144,7 @@
       "Camera Intelligence"
     ],
     "attendee_count": 14,
-    "scraped_date": "2026-12-09T19:48:17.995262"
+    "scraped_date": "2026-12-09T21:35:04.545207"
   },
   {
     "name": "Algosoup FDE Hackathon",
@@ -181,7 +162,7 @@
       "Claudia Maggi"
     ],
     "attendee_count": 61,
-    "scraped_date": "2026-12-09T19:48:23.540902"
+    "scraped_date": "2026-12-09T21:35:09.510627"
   },
   {
     "name": "Campaign Lab Christmas Hack Night!",
@@ -197,7 +178,7 @@
       "Noam"
     ],
     "attendee_count": 31,
-    "scraped_date": "2026-12-09T19:48:17.995291"
+    "scraped_date": "2026-12-09T21:35:04.545232"
   },
   {
     "name": "Buildathon London by MongoDB & HYPE",
@@ -215,7 +196,7 @@
       "Maja Brlek"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T19:48:17.995300"
+    "scraped_date": "2026-12-09T21:35:04.545240"
   },
   {
     "name": "Pathfounders Winter Party | An Evening for Europe’s Tech Builders",
@@ -233,6 +214,23 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T19:48:17.995318"
+    "scraped_date": "2026-12-09T21:35:04.545266"
+  },
+  {
+    "name": "kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage",
+    "date": "2026-12-17T13:00:00.000Z",
+    "end_date": "2026-12-17T21:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/clickh-gqb5",
+    "hosts": [
+      "ClickHouse Events",
+      "Daniel"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-09T21:35:04.545307"
   }
 ]

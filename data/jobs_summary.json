@@ -1,11 +1,11 @@
 {
-  "total_jobs": 194,
+  "total_jobs": 229,
   "categories": {
-    "summer-internships": 51,
-    "industrial-placements": 42,
-    "graduate-programmes": 90,
+    "summer-internships": 96,
+    "industrial-placements": 21,
+    "graduate-programmes": 101,
     "spring-weeks": 11
   },
-  "season": "2026",
-  "last_scraped": "2026-06-03T10:47:04.159919"
+  "season": "2027",
+  "last_scraped": "2026-12-09T21:34:59.732744"
 }
