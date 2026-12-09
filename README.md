@@ -7,9 +7,9 @@ StudentStack is a comprehensive dashboard for Computer Science students, aggrega
 ## ✨ Features
 
 ### 📊 **Live Opportunities**
-- **800+ Tech Jobs** - Internships, placements, and graduate roles from Trackr
+- **Tech Jobs** - Internships, placements, spring weeks and graduate roles from Trackr
 - **UK Hackathons** - Curated events from Luma
-- **Grants & Scholarships** - 900+ opportunities from UCAS
+- **Grants & Scholarships** - Funding opportunities from UCAS
 
 ### 👥 **Community**
 - **University Notes** - Share and verify module notes
@@ -22,7 +22,7 @@ StudentStack is a comprehensive dashboard for Computer Science students, aggrega
 - **Admins** - Full platform control
 
 ### ⚡ **Smart Features**
-- Personalized notification preferences
+- Personalised notification preferences
 - Real-time content updates
 - Role-based UI
 - Daily data refresh
@@ -48,9 +48,9 @@ StudentStack is a comprehensive dashboard for Computer Science students, aggrega
    cd StudentStack
    ```
 
-2. **Set up Firebase**
-   - Copy `firebase-config.example.js` to `firebase-config.js`
-   - Add your Firebase config
+2. **Firebase**
+   - `js/firebase-config.js` holds the web config for the live Firebase project. Firebase web API keys are public by design; access is controlled by `firestore.rules`.
+   - To run against your own Firebase project, replace the values in `js/firebase-config.js`.
 
 3. **Run locally**
    ```bash
@@ -62,11 +62,11 @@ StudentStack is a comprehensive dashboard for Computer Science students, aggrega
 
 Three scrapers run daily at 6 AM UTC via GitHub Actions:
 
-- **Trackr Scraper** - 800+ tech jobs
-- **Luma Scraper** - UK hackathons
-- **UCAS Scraper** - 900+ scholarships
+- **Trackr Scraper** (`trackr_scraper_final.py`) - tech jobs across four categories
+- **Luma Scraper** (`luma/luma_api_scraper.py`) - UK hackathons
+- **UCAS Scraper** (`ucas_scraper.py`) - scholarships and bursaries
 
-Data automatically commits back to the repo.
+The workflow is `.github/workflows/daily-scrape.yml`. Results are written to `data/` and committed back to the repo, and GitHub Pages redeploys the site with the fresh data. It can also be run by hand from the Actions tab (**Run workflow**).
 
 ## 👑 **User Roles & Permissions**
 
@@ -78,13 +78,14 @@ Data automatically commits back to the repo.
 
 ## 📝 **Environment Variables**
 
-Create a `.env` file for local scraper development:
+Copy `.env.example` to `.env` for local scraper development. Every setting has a sensible default, for example:
 ```env
-TRACKR_SEASON=2026
 UCAS_PAGES=5
 LUMA_LATITUDE=51.50853
 LUMA_LONGITUDE=-0.12574
 ```
+
+In GitHub Actions the same names can be set as repository variables to override the defaults.
 
 ## 🤝 **Contributing**
 
@@ -95,7 +96,7 @@ Want to add a feature or fix a bug?
 
 ## 📄 **License**
 
-MIT © StudentStack
+MIT. See [LICENSE](LICENSE).
 
 ## 🙏 **Acknowledgments**
 
