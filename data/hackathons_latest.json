@@ -1,130 +1,5 @@
 [
   {
-    "name": "Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London",
-    "date": "2026-12-08T18:00:00.000Z",
-    "end_date": "2026-12-08T21:00:00.000Z",
-    "location": "The Jellicoe, 5 Beaconsfield St, London N1C 4EW, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/town-n687",
-    "hosts": [
-      "Ellie",
-      "Ofer Shayo"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:49.527367"
-  },
-  {
-    "name": "Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One",
-    "date": "2026-12-08T18:30:00.000Z",
-    "end_date": "2026-12-08T21:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/v3mramua",
-    "hosts": [
-      "David Fogel",
-      "Yael Golan",
-      "Ofri Ben-Porat",
-      "Zehava Avior"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:44.213475"
-  },
-  {
-    "name": "Code of Law: The Legal Tech Hackathon",
-    "date": "2026-12-09T16:00:00.000Z",
-    "end_date": "2026-12-09T20:30:00.000Z",
-    "location": "UCL Main Campus, Gower St, London WC1E 6AE, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/oko4brzp",
-    "hosts": [
-      "Aarnav Agarwal",
-      "Reema Askar",
-      "Grace Sadan",
-      "Thomas Robinson-Kronrod",
-      "Manny"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:44.213551"
-  },
-  {
-    "name": "Build a Game w/JavaFX #4: Your World, Your Rules",
-    "date": "2026-12-09T17:00:00.000Z",
-    "end_date": "2026-12-09T19:00:00.000Z",
-    "location": "Bush House, 30 Aldwych, London WC2B 4BG, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/gf5kahu7",
-    "hosts": [
-      "KCL Tech Events"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:44.213573"
-  },
-  {
-    "name": "Building Again: An Event For Second Time Founder's",
-    "date": "2026-12-09T17:30:00.000Z",
-    "end_date": "2026-12-09T21:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/av5llsy4",
-    "hosts": [
-      "Jay Radia",
-      "Meelan Radia",
-      "Akhil Vaswani (Blissgrowth)"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:44.213590"
-  },
-  {
-    "name": "Grand Rounds Founders' Club🍸 x BuildHer",
-    "date": "2026-12-09T18:00:00.000Z",
-    "end_date": "2026-12-09T22:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/mxmceuqc",
-    "hosts": [
-      "Jane Vyshnova",
-      "BuildHer Labs",
-      "Jake Jones",
-      "Charlotte Johnson"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:44.213614"
-  },
-  {
-    "name": "Build Your First Onchain App: Prompts + Building with Arc Studio",
-    "date": "2026-12-09T18:30:00.000Z",
-    "end_date": "2026-12-09T21:30:00.000Z",
-    "location": "Encode Hub, 41 Pitfield St, London N1 6DA, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/encode-lqt2",
-    "hosts": [
-      "Encode Club"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-08T17:30:49.527459"
-  },
-  {
     "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
     "date": "2026-12-09T20:00:00.000Z",
     "end_date": "2026-12-10T00:00:00.000Z",
@@ -140,8 +15,8 @@
       "Imperial Entrepreneurs",
       "Magnus Bruce"
     ],
-    "attendee_count": 113,
-    "scraped_date": "2026-12-08T17:30:44.213637"
+    "attendee_count": 121,
+    "scraped_date": "2026-12-09T19:48:17.995172"
   },
   {
     "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
@@ -157,8 +32,8 @@
       "Jake Kitchiner",
       "Chris Peters"
     ],
-    "attendee_count": 28,
-    "scraped_date": "2026-12-08T17:30:49.527507"
+    "attendee_count": 29,
+    "scraped_date": "2026-12-09T19:48:23.540802"
   },
   {
     "name": "Kestrl X QMIFS: Building The Muslim Revolut",
@@ -177,8 +52,8 @@
       "Mahjabin",
       "Ishaaq"
     ],
-    "attendee_count": 34,
-    "scraped_date": "2026-12-08T17:30:44.213660"
+    "attendee_count": 38,
+    "scraped_date": "2026-12-09T19:48:17.995200"
   },
   {
     "name": "Disrupt the Ordinary Hackathon",
@@ -193,13 +68,13 @@
     "hosts": [
       "Ayush Patel"
     ],
-    "attendee_count": 55,
-    "scraped_date": "2026-12-08T17:30:49.527521"
+    "attendee_count": 52,
+    "scraped_date": "2026-12-09T19:48:23.540827"
   },
   {
     "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
     "date": "2026-12-10T18:00:00.000Z",
-    "end_date": "2026-12-10T22:00:00.000Z",
+    "end_date": "2026-12-10T21:30:00.000Z",
     "location": "",
     "city": "London",
     "country": "United Kingdom",
@@ -212,8 +87,8 @@
       "Jack Bridger",
       "Charlie Ward"
     ],
-    "attendee_count": 145,
-    "scraped_date": "2026-12-08T17:30:49.527533"
+    "attendee_count": 150,
+    "scraped_date": "2026-12-09T19:48:23.540839"
   },
   {
     "name": "Hack the Heck: AI Hacking Hackathon",
@@ -231,7 +106,7 @@
       "Antler in the UK"
     ],
     "attendee_count": 133,
-    "scraped_date": "2026-12-08T17:30:49.527569"
+    "scraped_date": "2026-12-09T19:48:23.540870"
   },
   {
     "name": "ApprenticeHack Winter Build Night",
@@ -249,8 +124,8 @@
       "Mo Maygi",
       "Sam O"
     ],
-    "attendee_count": 52,
-    "scraped_date": "2026-12-08T17:30:44.213701"
+    "attendee_count": 0,
+    "scraped_date": "2026-12-09T19:48:17.995246"
   },
   {
     "name": "Orchestra Hackathon",
@@ -269,7 +144,95 @@
       "Modal",
       "Natalie Chan"
     ],
-    "attendee_count": 87,
-    "scraped_date": "2026-12-08T17:30:49.527584"
+    "attendee_count": 86,
+    "scraped_date": "2026-12-09T19:48:23.540882"
+  },
+  {
+    "name": "Holiday Camera Hack",
+    "date": "2026-12-12T12:30:00.000Z",
+    "end_date": "2026-12-12T19:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/r9xqujk2",
+    "hosts": [
+      "Vishal Kumar",
+      "Dominic Norton",
+      "Camera Intelligence"
+    ],
+    "attendee_count": 14,
+    "scraped_date": "2026-12-09T19:48:17.995262"
+  },
+  {
+    "name": "Algosoup FDE Hackathon",
+    "date": "2026-12-13T09:00:00.000Z",
+    "end_date": "2026-12-13T13:00:00.000Z",
+    "location": "Corgi Cafe, 74 Great Eastern St, London EC2A 3JL, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/3us4w42d",
+    "hosts": [
+      "Arham Shuaib",
+      "Tavily Events",
+      "Claudia Maggi"
+    ],
+    "attendee_count": 61,
+    "scraped_date": "2026-12-09T19:48:23.540902"
+  },
+  {
+    "name": "Campaign Lab Christmas Hack Night!",
+    "date": "2026-12-14T19:00:00.000Z",
+    "end_date": "2026-12-14T22:00:00.000Z",
+    "location": "Newspeak House, 133 Bethnal Grn Rd, London E2 7DG, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/kcld9hn7",
+    "hosts": [
+      "Noam"
+    ],
+    "attendee_count": 31,
+    "scraped_date": "2026-12-09T19:48:17.995291"
+  },
+  {
+    "name": "Buildathon London by MongoDB & HYPE",
+    "date": "2026-12-15T18:00:00.000Z",
+    "end_date": "2026-12-15T22:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/buildathonlondon",
+    "hosts": [
+      "John Roche",
+      "MongoDB",
+      "Maja Brlek"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-09T19:48:17.995300"
+  },
+  {
+    "name": "Pathfounders Winter Party | An Evening for Europe’s Tech Builders",
+    "date": "2026-12-15T18:30:00.000Z",
+    "end_date": "2026-12-15T22:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/xd6zdx6d",
+    "hosts": [
+      "Pathfounders",
+      "Mike Butcher",
+      "Encode Club"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-09T19:48:17.995318"
   }
 ]
