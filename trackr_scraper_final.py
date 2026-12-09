@@ -156,6 +156,14 @@ def pick_recent_jobs(jobs, limit=3):
     return selected
 
 
+# Trackr renamed its industries (e.g. "Technology" is now "Tech").
+INDUSTRY_ALIASES = {"technology": "Tech"}
+
+
+def normalise_industry(value):
+    return INDUSTRY_ALIASES.get(value.strip().lower(), value.strip())
+
+
 def default_season(now_utc=None):
     """Trackr labels each recruiting cycle by the year roles start.
 
@@ -188,13 +196,13 @@ class TrackrScraper:
     def __init__(self):
         self.api_url = env_str("TRACKR_API_URL", "https://api.the-trackr.com/programmes")
         self.region = env_str("TRACKR_REGION", "UK")
-        self.industry = env_str("TRACKR_INDUSTRY", "Technology")
+        self.industry = normalise_industry(env_str("TRACKR_INDUSTRY", "Tech"))
         self.request_timeout_seconds = env_int("TRACKR_TIMEOUT_SECONDS", 30)
         self.request_interval_seconds = env_float("TRACKR_REQUEST_INTERVAL_SECONDS", 2)
         self.headers = {
             'User-Agent': env_str('TRACKR_USER_AGENT', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'),
             'Accept': 'application/json',
-            'Referer': env_str('TRACKR_REFERER', 'https://app.the-trackr.com/uk-technology/summer-internships')
+            'Referer': env_str('TRACKR_REFERER', 'https://app.the-trackr.com/uk-tech/graduate-programmes')
         }
 
     def get_existing_scraped_dates(self):
