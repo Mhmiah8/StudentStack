@@ -1,77 +1,5 @@
 [
   {
-    "name": "B2B Unplugged: The Creator Sessions: Humans vs AI: should marketers build community or AI agents in 2027?(Christmas special)",
-    "date": "2026-12-10T17:45:00.000Z",
-    "end_date": "2026-12-10T21:00:00.000Z",
-    "location": "103 Farringdon Rd, London EC1R 3BS, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/0evozlzw",
-    "hosts": [
-      "Jake Kitchiner",
-      "Chris Peters"
-    ],
-    "attendee_count": 29,
-    "scraped_date": "2026-12-09T21:35:09.510501"
-  },
-  {
-    "name": "Kestrl X QMIFS: Building The Muslim Revolut",
-    "date": "2026-12-10T18:00:00.000Z",
-    "end_date": "2026-12-10T20:00:00.000Z",
-    "location": "Queen Mary University of London, 327 Mile End Rd, Bethnal Green, London E1 4NS, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/pz58b164",
-    "hosts": [
-      "Queen Mary Islamic Finance Society",
-      "Yusuf Mortuza",
-      "Syeda Aaisha Masroor",
-      "Mahjabin",
-      "Ishaaq"
-    ],
-    "attendee_count": 38,
-    "scraped_date": "2026-12-09T21:35:04.545140"
-  },
-  {
-    "name": "Disrupt the Ordinary Hackathon",
-    "date": "2026-12-10T18:00:00.000Z",
-    "end_date": "2026-12-10T21:00:00.000Z",
-    "location": "Civo Tech Junction, First Floor, 32-37 Cowper St, London EC2A 4AW, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/c8iyop9v",
-    "hosts": [
-      "Ayush Patel"
-    ],
-    "attendee_count": 52,
-    "scraped_date": "2026-12-09T21:35:09.510525"
-  },
-  {
-    "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
-    "date": "2026-12-10T18:00:00.000Z",
-    "end_date": "2026-12-10T21:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/exe-xnj5",
-    "hosts": [
-      "Jana Iris",
-      "Common Magic",
-      "Jack Bridger",
-      "Charlie Ward"
-    ],
-    "attendee_count": 148,
-    "scraped_date": "2026-12-09T21:35:09.510553"
-  },
-  {
     "name": "Hack the Heck: AI Hacking Hackathon",
     "date": "2026-12-11T17:00:00.000Z",
     "end_date": "2026-12-11T22:30:00.000Z",
@@ -86,8 +14,8 @@
       "Paul Price",
       "Antler in the UK"
     ],
-    "attendee_count": 131,
-    "scraped_date": "2026-12-09T21:35:09.510586"
+    "attendee_count": 128,
+    "scraped_date": "2026-12-10T21:45:49.294392"
   },
   {
     "name": "ApprenticeHack Winter Build Night",
@@ -106,7 +34,7 @@
       "Sam O"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T21:35:04.545187"
+    "scraped_date": "2026-12-10T21:45:44.823420"
   },
   {
     "name": "Orchestra Hackathon",
@@ -125,8 +53,8 @@
       "Modal",
       "Natalie Chan"
     ],
-    "attendee_count": 86,
-    "scraped_date": "2026-12-09T21:35:09.510602"
+    "attendee_count": 100,
+    "scraped_date": "2026-12-10T21:45:49.294417"
   },
   {
     "name": "Holiday Camera Hack",
@@ -143,8 +71,8 @@
       "Dominic Norton",
       "Camera Intelligence"
     ],
-    "attendee_count": 14,
-    "scraped_date": "2026-12-09T21:35:04.545207"
+    "attendee_count": 15,
+    "scraped_date": "2026-12-10T21:45:44.823457"
   },
   {
     "name": "Algosoup FDE Hackathon",
@@ -161,8 +89,8 @@
       "Tavily Events",
       "Claudia Maggi"
     ],
-    "attendee_count": 61,
-    "scraped_date": "2026-12-09T21:35:09.510627"
+    "attendee_count": 65,
+    "scraped_date": "2026-12-10T21:45:49.294452"
   },
   {
     "name": "Campaign Lab Christmas Hack Night!",
@@ -177,8 +105,8 @@
     "hosts": [
       "Noam"
     ],
-    "attendee_count": 31,
-    "scraped_date": "2026-12-09T21:35:04.545232"
+    "attendee_count": 33,
+    "scraped_date": "2026-12-10T21:45:44.823480"
   },
   {
     "name": "Buildathon London by MongoDB & HYPE",
@@ -196,7 +124,7 @@
       "Maja Brlek"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T21:35:04.545240"
+    "scraped_date": "2026-12-10T21:45:44.823506"
   },
   {
     "name": "Pathfounders Winter Party | An Evening for Europe’s Tech Builders",
@@ -214,7 +142,42 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T21:35:04.545266"
+    "scraped_date": "2026-12-10T21:45:44.823528"
+  },
+  {
+    "name": "Pre-Christmas Hack & Founders Meetup",
+    "date": "2026-12-16T10:00:00.000Z",
+    "end_date": "2026-12-16T18:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/ukai-4vid",
+    "hosts": [
+      "Imperial FinTech & Blockchain",
+      "ming",
+      "May"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-10T21:45:49.294495"
+  },
+  {
+    "name": "How Small Teams Can Crack Content with AI, ft. CodeWords Elena",
+    "date": "2026-12-16T18:30:00.000Z",
+    "end_date": "2026-12-16T21:30:00.000Z",
+    "location": "Clutha House, 10 Storey's Gate, London SW1P 3AY, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/8814yt98",
+    "hosts": [
+      "sequel",
+      "CodeWords Events"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-10T21:45:49.294514"
   },
   {
     "name": "kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage",
@@ -231,6 +194,23 @@
       "Daniel"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-09T21:35:04.545307"
+    "scraped_date": "2026-12-10T21:45:44.823572"
+  },
+  {
+    "name": "DATE TBC - Build Night London - Collabor8 x Base44",
+    "date": "2027-01-01T15:00:00.000Z",
+    "end_date": "2027-01-01T20:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/g9781sxr",
+    "hosts": [
+      "Joshua Grant",
+      "Ore Segal"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-10T21:45:44.823585"
   }
 ]
