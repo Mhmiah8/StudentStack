@@ -1,42 +1,5 @@
 [
   {
-    "name": "Hack the Heck: AI Hacking Hackathon",
-    "date": "2026-12-11T17:00:00.000Z",
-    "end_date": "2026-12-11T22:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/woinor1c",
-    "hosts": [
-      "Sumaiya Hossain",
-      "Paul Price",
-      "Antler in the UK"
-    ],
-    "attendee_count": 128,
-    "scraped_date": "2026-12-10T21:45:49.294392"
-  },
-  {
-    "name": "ApprenticeHack Winter Build Night",
-    "date": "2026-12-11T17:30:00.000Z",
-    "end_date": "2026-12-11T22:30:00.000Z",
-    "location": "Halkin - 1-2 Paris Garden, 1-2 Paris Garden, London SE1 8ND, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/tz3nxtub",
-    "hosts": [
-      "ApprenticeHack",
-      "Caden Cheong",
-      "Mo Maygi",
-      "Sam O"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:44.823420"
-  },
-  {
     "name": "Orchestra Hackathon",
     "date": "2026-12-12T09:00:00.000Z",
     "end_date": "2026-12-12T21:00:00.000Z",
@@ -53,8 +16,8 @@
       "Modal",
       "Natalie Chan"
     ],
-    "attendee_count": 100,
-    "scraped_date": "2026-12-10T21:45:49.294417"
+    "attendee_count": 93,
+    "scraped_date": "2026-12-11T22:44:18.302022"
   },
   {
     "name": "Holiday Camera Hack",
@@ -71,8 +34,8 @@
       "Dominic Norton",
       "Camera Intelligence"
     ],
-    "attendee_count": 15,
-    "scraped_date": "2026-12-10T21:45:44.823457"
+    "attendee_count": 17,
+    "scraped_date": "2026-12-11T22:44:13.207803"
   },
   {
     "name": "Algosoup FDE Hackathon",
@@ -90,7 +53,7 @@
       "Claudia Maggi"
     ],
     "attendee_count": 65,
-    "scraped_date": "2026-12-10T21:45:49.294452"
+    "scraped_date": "2026-12-11T22:44:18.302061"
   },
   {
     "name": "Campaign Lab Christmas Hack Night!",
@@ -105,8 +68,8 @@
     "hosts": [
       "Noam"
     ],
-    "attendee_count": 33,
-    "scraped_date": "2026-12-10T21:45:44.823480"
+    "attendee_count": 37,
+    "scraped_date": "2026-12-11T22:44:13.207857"
   },
   {
     "name": "Buildathon London by MongoDB & HYPE",
@@ -124,7 +87,7 @@
       "Maja Brlek"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:44.823506"
+    "scraped_date": "2026-12-11T22:44:13.207872"
   },
   {
     "name": "Pathfounders Winter Party | An Evening for Europe’s Tech Builders",
@@ -142,7 +105,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:44.823528"
+    "scraped_date": "2026-12-11T22:44:13.207908"
   },
   {
     "name": "Pre-Christmas Hack & Founders Meetup",
@@ -160,7 +123,7 @@
       "May"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:49.294495"
+    "scraped_date": "2026-12-11T22:44:18.302122"
   },
   {
     "name": "How Small Teams Can Crack Content with AI, ft. CodeWords Elena",
@@ -177,7 +140,7 @@
       "CodeWords Events"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:49.294514"
+    "scraped_date": "2026-12-11T22:44:18.302147"
   },
   {
     "name": "kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage",
@@ -194,7 +157,25 @@
       "Daniel"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:44.823572"
+    "scraped_date": "2026-12-11T22:44:13.207991"
+  },
+  {
+    "name": "Codex Shipmas London",
+    "date": "2026-12-17T18:00:00.000Z",
+    "end_date": "2026-12-17T21:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/codex-shipmas-ldn",
+    "hosts": [
+      "Andy Tyler",
+      "Thomas Michael Mann",
+      "Oscar Falemara"
+    ],
+    "attendee_count": 3,
+    "scraped_date": "2026-12-11T22:44:18.302167"
   },
   {
     "name": "DATE TBC - Build Night London - Collabor8 x Base44",
@@ -211,6 +192,22 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-10T21:45:44.823585"
+    "scraped_date": "2026-12-11T22:44:13.208014"
+  },
+  {
+    "name": "Campaign Lab Winter Hack Night!",
+    "date": "2027-01-11T19:00:00.000Z",
+    "end_date": "2027-01-11T22:00:00.000Z",
+    "location": "Newspeak House, 133 Bethnal Grn Rd, London E2 7DG, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/0fthrg75",
+    "hosts": [
+      "Noam"
+    ],
+    "attendee_count": 11,
+    "scraped_date": "2026-12-11T22:44:13.208045"
   }
 ]

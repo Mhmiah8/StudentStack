@@ -1,25 +1,5 @@
 [
   {
-    "id": "0vadjwumfv",
-    "company": "Instil Software",
-    "programme": "Placement Agentic Software Engineer - 2027",
-    "category": "industrial-placements",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855479"
-  },
-  {
     "id": "29w3vzeyip",
     "company": "IBM",
     "programme": "Software Developer Intern 2027 (12 month Placement)",
@@ -31,7 +11,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-12-03T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-12T00:00:00.000Z",
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -183,26 +163,24 @@
     "scraped_date": "2026-12-09T21:34:34.855745"
   },
   {
-    "id": "gc6mvcur41",
-    "company": "Engelhart",
-    "programme": "Data Engineer Intern (sandwich placement year)",
+    "id": "h8f69ersb1",
+    "company": "Holiday Extras",
+    "programme": "Software Engineer Industrial Placement 2027",
     "category": "industrial-placements",
     "categories": [
-      "Data Science",
-      "IT",
-      "AI and Machine Learning"
+      "Software Engineering"
     ],
     "season": "2027",
     "region": "UK",
     "locations": "UK",
-    "opening_date": "2026-12-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-06T00:00:00.000Z",
+    "url": "https://apply.workable.com/holiday-extras/j/229405F2FA?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855750"
+    "scraped_date": "2026-12-11T22:43:46.494573"
   },
   {
     "id": "htr8d9x4ps",
@@ -223,27 +201,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.855775"
-  },
-  {
-    "id": "hyjlm5po26",
-    "company": "D.E. Shaw",
-    "programme": "Systems Administrator Industry Placement Year",
-    "category": "industrial-placements",
-    "categories": [
-      "Promoted",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-06-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://www.deshaw.com/careers/systems-administrator-industry-placement-year-london-5922?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Technology_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855781"
   },
   {
     "id": "if5mhkuo7l",
@@ -287,6 +244,26 @@
     "scraped_date": "2026-12-09T21:34:34.855877"
   },
   {
+    "id": "nte49219o5",
+    "company": "RBC Capital Markets",
+    "programme": "Investment Banking: 2027 Data Analytics Placement Analyst",
+    "category": "industrial-placements",
+    "categories": [
+      "Data Science"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-06T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://rbccmgraduates.gtisolutions.co.uk/investment-banking---business-management-data-analytics-industrial-placement/412/viewdetails?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494751"
+  },
+  {
     "id": "oz28ejnk7o",
     "company": "Engelhart",
     "programme": "Application Support Intern (sandwich placement year)",
@@ -309,6 +286,27 @@
     "scraped_date": "2026-12-09T21:34:34.855912"
   },
   {
+    "id": "phagqm50eh",
+    "company": "Seagate Technology",
+    "programme": "IT Intern",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-17T00:00:00.000Z",
+    "url": "https://seagatecareers.com/job/IT-Intern/15653-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494796"
+  },
+  {
     "id": "pzc3nkipwb",
     "company": "CGI",
     "programme": "Technical Industrial Placement",
@@ -327,6 +325,47 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.855946"
+  },
+  {
+    "id": "qoa0y1pvfz",
+    "company": "Seagate Technology",
+    "programme": "End User Support IT Intern",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-04T00:00:00.000Z",
+    "closing_date": "2027-01-12T00:00:00.000Z",
+    "url": "https://seagatecareers.com/job/End-User-Support-IT-Intern/15164-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494848"
+  },
+  {
+    "id": "s7hveq3d2b",
+    "company": "Caterpillar",
+    "programme": "Information Technology - 12 Month Placement Scheme",
+    "category": "industrial-placements",
+    "categories": [
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-07T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://cat.wd5.myworkdayjobs.com/en-GB/CaterpillarCareers/details/Information-Technology---12-Month-Placement-Scheme_R0000395250?q=Information+Technology+-+12+Month+Placement+Scheme&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494921"
   },
   {
     "id": "s8jl2hcb66",
@@ -389,6 +428,46 @@
     "scraped_date": "2026-12-09T21:34:34.856113"
   },
   {
+    "id": "ukw6pg5m8e",
+    "company": "HM Land Registry",
+    "programme": "Student Placement - Junior Software Developer",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-04T00:00:00.000Z",
+    "url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2024659&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "No",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495008"
+  },
+  {
+    "id": "urpxbkoyfr",
+    "company": "Mountain Warehouse",
+    "programme": "Software Developer – Year in Industry Placement Year 2027/28",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-31T00:00:00.000Z",
+    "url": "https://careers.mountaingroup.com/en/postings/c249641f-e661-4f8e-ac4a-159b02c8c648?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495019"
+  },
+  {
     "id": "v3dfnyrvp9",
     "company": "Vertiv",
     "programme": "Placement Student - Software Engineering",
@@ -427,5 +506,46 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.856160"
+  },
+  {
+    "id": "xfb4hs28th",
+    "company": "Keysight",
+    "programme": "Software Development Placement",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://jobs.keysight.com/external/jobs/58786?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495154"
+  },
+  {
+    "id": "ze5z14mgb4",
+    "company": "CFC",
+    "programme": "Cyber Security Industrial Placement - 2027",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-11T00:00:00.000Z",
+    "closing_date": "2027-01-10T00:00:00.000Z",
+    "url": "https://cfc.pinpointhq.com/en/postings/496db543-36c7-4fc8-bc7d-a4ca5b32334a?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495187"
   }
 ]

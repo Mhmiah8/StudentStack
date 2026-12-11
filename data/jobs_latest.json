@@ -32,7 +32,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-11-07T00:00:00.000Z",
-    "closing_date": "2027-01-02T00:00:00.000Z",
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://www.wellsfargojobs.com/en/jobs/r-581607/technology-internship-program/?publisher=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -82,26 +82,6 @@
     "scraped_date": "2026-12-09T21:34:26.778883"
   },
   {
-    "id": "3ie5vdu36x",
-    "company": "Scale AI",
-    "programme": "Software Engineering Intern (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-13T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730846005?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.778899"
-  },
-  {
     "id": "58tk74zd6o",
     "company": "Addepar",
     "programme": "Data Intern - Summer 2027",
@@ -142,27 +122,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.778932"
-  },
-  {
-    "id": "7exywj6p73",
-    "company": "Roku",
-    "programme": "Software Engineering Internship Program (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "AI and Machine Learning",
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://www.weareroku.com/jobs/search?page=1&country_codes%5B%5D=GB&query=%22summer+2027%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.778961"
   },
   {
     "id": "8i3mkzmamq",
@@ -450,28 +409,6 @@
     "scraped_date": "2026-12-09T21:34:26.779151"
   },
   {
-    "id": "eocg5pmccj",
-    "company": "EY",
-    "programme": "EY-Parthenon Summer Internship 2027",
-    "category": "summer-internships",
-    "categories": [
-      "Tech Consulting",
-      "Data Science",
-      "AI and Machine Learning"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-15T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D41%26business-area%5B%5D%3D312%26sub-business-area%5B%5D%3D327%26sub-business-area%5B%5D%3D97&paged=0&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779179"
-  },
-  {
     "id": "ezkl5odb9f",
     "company": "Balyasny Asset Management",
     "programme": "Software Engineering (Summer Internship)",
@@ -594,27 +531,6 @@
     "scraped_date": "2026-12-09T21:34:26.779237"
   },
   {
-    "id": "g0ybbmlvy8",
-    "company": "Roku",
-    "programme": "AI Engineering Internship Program (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "AI and Machine Learning",
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://www.weareroku.com/jobs/search?page=1&country_codes%5B%5D=GB&query=%22summer+2027%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779249"
-  },
-  {
     "id": "g5z3d240ue",
     "company": "Citadel",
     "programme": "Software Engineer - Intern (Europe)",
@@ -706,7 +622,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-10-08T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8867730002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
     "format": null,
     "eligibility": null,
@@ -741,7 +657,8 @@
     "programme": "Summer Placement - Data Analyst",
     "category": "summer-internships",
     "categories": [
-      "Software Engineering"
+      "Data Science",
+      "Cyber Security"
     ],
     "season": "2027",
     "region": "UK",
@@ -837,26 +754,6 @@
     "scraped_date": "2026-12-09T21:34:26.779390"
   },
   {
-    "id": "l0cnl0yc33",
-    "company": "SAS",
-    "programme": "Software Developer - 2027 Summer Internship",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-26T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://global-sas.icims.com/jobs/42731/software-developer-intern--2027-glasgow-summer-r%26d-internship/job?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779419"
-  },
-  {
     "id": "l2ciixx399",
     "company": "Palantir",
     "programme": "Software Engineer, Internship",
@@ -930,7 +827,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-11-18T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-14T00:00:00.000Z",
     "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250538/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
     "format": null,
     "eligibility": null,
@@ -1182,26 +1079,6 @@
     "scraped_date": "2026-12-09T21:34:26.779566"
   },
   {
-    "id": "oms7jd6k39",
-    "company": "Nutanix",
-    "programme": "Software Engineering Intern (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.nutanix.com/en/jobs/32980/software-engineering-intern-summer-2027/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779569"
-  },
-  {
     "id": "op4yxn3ves",
     "company": "TPP",
     "programme": "Summer Internship - Software Developer",
@@ -1222,27 +1099,6 @@
     "scraped_date": "2026-12-09T21:34:26.779572"
   },
   {
-    "id": "opdyj72fo7",
-    "company": "Visa",
-    "programme": "Software Engineer Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Data Science",
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-12T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers?q=%22software+engineer+intern%22&jobFamily=2745bc1368021016a99151158b7a3a64&locationCountry=29247e57dbaf46fb855b224e03170bc7&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779575"
-  },
-  {
     "id": "ot9fn8ilmy",
     "company": "Apple",
     "programme": "Camera Software (Intern)",
@@ -1261,26 +1117,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.779582"
-  },
-  {
-    "id": "otm1vvt381",
-    "company": "Verisk",
-    "programme": "2027 Summer Internship Program - Integration Analyst Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-26T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779585"
   },
   {
     "id": "ovz9c0vgx3",
@@ -1314,7 +1150,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-09-17T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-12T00:00:00.000Z",
     "url": "https://www.epicgames.com/site/careers/jobs/6163851004?lang=en-US&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -1383,26 +1219,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.779634"
-  },
-  {
-    "id": "q6pqndt2zx",
-    "company": "IBM",
-    "programme": "Data Insights, Analytics & Technology Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-09T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138998&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779643"
   },
   {
     "id": "qhq0lohbtv",
@@ -1565,26 +1381,6 @@
     "scraped_date": "2026-12-09T21:34:26.779719"
   },
   {
-    "id": "sl2xxrkodh",
-    "company": "Expedia",
-    "programme": "Software Development Engineering Intern 2027",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-13T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/private/details/Applied-Science-Intern---Masters---2027---London_R-110540?workerSubType=c553432013ba103b0b56537ed4c71d12&locations=c553432013ba103bbc5cdb239b2d53be&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779744"
-  },
-  {
     "id": "t4367rs50l",
     "company": "EY",
     "programme": "Technology Risk Summer Internship - 2027",
@@ -1688,9 +1484,9 @@
     "scraped_date": "2026-12-09T21:34:26.779808"
   },
   {
-    "id": "vx57m7vdgn",
-    "company": "RBC Capital Markets",
-    "programme": "2027 Summer Analyst - Quantitative Technology Services",
+    "id": "vdcbqy5xab",
+    "company": "Nordic Semiconductor",
+    "programme": "Summer Internship 2027 - Wi-Fi SoC Software",
     "category": "summer-internships",
     "categories": [
       "Software Engineering"
@@ -1698,14 +1494,14 @@
     "season": "2027",
     "region": "UK",
     "locations": "UK",
-    "opening_date": "2026-09-11T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://rbccmgraduates.gtisolutions.co.uk/2027-summer-analyst---quantitative-technology-services/399/viewdetails?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": "2027-01-31T00:00:00.000Z",
+    "url": "https://careers.nordicsemi.com/jobs/8854498-summer-internship-2027-wi-fi-soc-software-uk?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779850"
+    "scraped_date": "2026-12-11T22:43:37.226479"
   },
   {
     "id": "whfx1phw0f",
@@ -1857,7 +1653,8 @@
     "programme": "Summer Placement - Cyber",
     "category": "summer-internships",
     "categories": [
-      "Software Engineering"
+      "Data Science",
+      "Cyber Security"
     ],
     "season": "2027",
     "region": "UK",
@@ -1932,26 +1729,6 @@
     "scraped_date": "2026-12-09T21:34:26.780027"
   },
   {
-    "id": "0vadjwumfv",
-    "company": "Instil Software",
-    "programme": "Placement Agentic Software Engineer - 2027",
-    "category": "industrial-placements",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855479"
-  },
-  {
     "id": "29w3vzeyip",
     "company": "IBM",
     "programme": "Software Developer Intern 2027 (12 month Placement)",
@@ -1963,7 +1740,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-12-03T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-12T00:00:00.000Z",
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -2115,26 +1892,24 @@
     "scraped_date": "2026-12-09T21:34:34.855745"
   },
   {
-    "id": "gc6mvcur41",
-    "company": "Engelhart",
-    "programme": "Data Engineer Intern (sandwich placement year)",
+    "id": "h8f69ersb1",
+    "company": "Holiday Extras",
+    "programme": "Software Engineer Industrial Placement 2027",
     "category": "industrial-placements",
     "categories": [
-      "Data Science",
-      "IT",
-      "AI and Machine Learning"
+      "Software Engineering"
     ],
     "season": "2027",
     "region": "UK",
     "locations": "UK",
-    "opening_date": "2026-12-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-06T00:00:00.000Z",
+    "url": "https://apply.workable.com/holiday-extras/j/229405F2FA?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855750"
+    "scraped_date": "2026-12-11T22:43:46.494573"
   },
   {
     "id": "htr8d9x4ps",
@@ -2155,27 +1930,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.855775"
-  },
-  {
-    "id": "hyjlm5po26",
-    "company": "D.E. Shaw",
-    "programme": "Systems Administrator Industry Placement Year",
-    "category": "industrial-placements",
-    "categories": [
-      "Promoted",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-06-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://www.deshaw.com/careers/systems-administrator-industry-placement-year-london-5922?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Technology_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855781"
   },
   {
     "id": "if5mhkuo7l",
@@ -2219,6 +1973,26 @@
     "scraped_date": "2026-12-09T21:34:34.855877"
   },
   {
+    "id": "nte49219o5",
+    "company": "RBC Capital Markets",
+    "programme": "Investment Banking: 2027 Data Analytics Placement Analyst",
+    "category": "industrial-placements",
+    "categories": [
+      "Data Science"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-06T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://rbccmgraduates.gtisolutions.co.uk/investment-banking---business-management-data-analytics-industrial-placement/412/viewdetails?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494751"
+  },
+  {
     "id": "oz28ejnk7o",
     "company": "Engelhart",
     "programme": "Application Support Intern (sandwich placement year)",
@@ -2241,6 +2015,27 @@
     "scraped_date": "2026-12-09T21:34:34.855912"
   },
   {
+    "id": "phagqm50eh",
+    "company": "Seagate Technology",
+    "programme": "IT Intern",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-17T00:00:00.000Z",
+    "url": "https://seagatecareers.com/job/IT-Intern/15653-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494796"
+  },
+  {
     "id": "pzc3nkipwb",
     "company": "CGI",
     "programme": "Technical Industrial Placement",
@@ -2259,6 +2054,47 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.855946"
+  },
+  {
+    "id": "qoa0y1pvfz",
+    "company": "Seagate Technology",
+    "programme": "End User Support IT Intern",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-04T00:00:00.000Z",
+    "closing_date": "2027-01-12T00:00:00.000Z",
+    "url": "https://seagatecareers.com/job/End-User-Support-IT-Intern/15164-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494848"
+  },
+  {
+    "id": "s7hveq3d2b",
+    "company": "Caterpillar",
+    "programme": "Information Technology - 12 Month Placement Scheme",
+    "category": "industrial-placements",
+    "categories": [
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-07T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://cat.wd5.myworkdayjobs.com/en-GB/CaterpillarCareers/details/Information-Technology---12-Month-Placement-Scheme_R0000395250?q=Information+Technology+-+12+Month+Placement+Scheme&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.494921"
   },
   {
     "id": "s8jl2hcb66",
@@ -2321,6 +2157,46 @@
     "scraped_date": "2026-12-09T21:34:34.856113"
   },
   {
+    "id": "ukw6pg5m8e",
+    "company": "HM Land Registry",
+    "programme": "Student Placement - Junior Software Developer",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-04T00:00:00.000Z",
+    "url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2024659&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "No",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495008"
+  },
+  {
+    "id": "urpxbkoyfr",
+    "company": "Mountain Warehouse",
+    "programme": "Software Developer – Year in Industry Placement Year 2027/28",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": "2027-01-31T00:00:00.000Z",
+    "url": "https://careers.mountaingroup.com/en/postings/c249641f-e661-4f8e-ac4a-159b02c8c648?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495019"
+  },
+  {
     "id": "v3dfnyrvp9",
     "company": "Vertiv",
     "programme": "Placement Student - Software Engineering",
@@ -2359,6 +2235,47 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.856160"
+  },
+  {
+    "id": "xfb4hs28th",
+    "company": "Keysight",
+    "programme": "Software Development Placement",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-09T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://jobs.keysight.com/external/jobs/58786?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495154"
+  },
+  {
+    "id": "ze5z14mgb4",
+    "company": "CFC",
+    "programme": "Cyber Security Industrial Placement - 2027",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-11T00:00:00.000Z",
+    "closing_date": "2027-01-10T00:00:00.000Z",
+    "url": "https://cfc.pinpointhq.com/en/postings/496db543-36c7-4fc8-bc7d-a4ca5b32334a?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:46.495187"
   },
   {
     "id": "075t6qs4zt",
@@ -2403,66 +2320,6 @@
     "scraped_date": "2026-12-09T21:34:46.306498"
   },
   {
-    "id": "0b6ev6d3nq",
-    "company": "HR Wallingford",
-    "programme": "Graduate Software Developer",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-20T00:00:00.000Z",
-    "closing_date": "2026-12-18T00:00:00.000Z",
-    "url": "https://job-boards.eu.greenhouse.io/hrwallingford/jobs/5042719101?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306503"
-  },
-  {
-    "id": "0dsb55u2n4",
-    "company": "Frontier Economics",
-    "programme": "2027 Junior Data Scientist",
-    "category": "graduate-programmes",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-30T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://frontiereconomics.wd3.myworkdayjobs.com/en-US/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306508"
-  },
-  {
-    "id": "305rxyv5ro",
-    "company": "Clearwater Analytics",
-    "programme": "Associate Software Development Engineer (June 2027)",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/jobs?q=%22Associate+Software+Development+Engineer+%28June+2027+Start+Date%29%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306541"
-  },
-  {
     "id": "3xsgkct961",
     "company": "BAE Systems",
     "programme": "Graduate Software Engineer",
@@ -2482,26 +2339,6 @@
     "cv_required": "No",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306549"
-  },
-  {
-    "id": "4jpoioryyq",
-    "company": "Stripe",
-    "programme": "Software Engineer, New Grad",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-08-31T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://stripe.com/careers/listing/software-engineer-new-grad/8130930?gh_jid=8130930&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306558"
   },
   {
     "id": "4nergawvuv",
@@ -2547,9 +2384,9 @@
     "scraped_date": "2026-12-09T21:34:46.306571"
   },
   {
-    "id": "52niwnen5s",
-    "company": "Instil Software",
-    "programme": "Graduate Agentic Software Engineer - 2027",
+    "id": "5aj6ljo9io",
+    "company": "IBM",
+    "programme": "Graduate Back-End Developer",
     "category": "graduate-programmes",
     "categories": [
       "Software Engineering"
@@ -2557,14 +2394,14 @@
     "season": "2027",
     "region": "UK",
     "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://jobs.ashbyhq.com/instil/5d2b8cc5-1276-4993-a407-ed502cd79fc8?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148560&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306574"
+    "scraped_date": "2026-12-11T22:43:57.185083"
   },
   {
     "id": "637t4ee2qs",
@@ -2585,26 +2422,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306596"
-  },
-  {
-    "id": "7k5qldl0us",
-    "company": "Aon",
-    "programme": "Graduate Programme 2027 - Data Solutions (Wealth Solutions)",
-    "category": "graduate-programmes",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-26T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://jobs.aon.com/jobs/108020?lang=en-us&previousLocale=en-US&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306617"
   },
   {
     "id": "7ny7y5n0tq",
@@ -3003,26 +2820,6 @@
     "scraped_date": "2026-12-09T21:34:46.306915"
   },
   {
-    "id": "enn68qdlq5",
-    "company": "Arnold Clark",
-    "programme": "Graduate Cyber Security Analyst",
-    "category": "graduate-programmes",
-    "categories": [
-      "Cyber Security"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-06T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.arnoldclark.com/job/graduate-cyber-security-analyst-92632.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306918"
-  },
-  {
     "id": "etj3b48h53",
     "company": "Thales",
     "programme": "2027 Software Engineering Graduate",
@@ -3041,6 +2838,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306926"
+  },
+  {
+    "id": "fglugs8zah",
+    "company": "GRAYCE",
+    "programme": "Graduate Technology Consultant",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science",
+      "Tech Consulting"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-04T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.workable.com/grayce/j/45A13392FB/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:57.185481"
   },
   {
     "id": "fj7210ewjt",
@@ -3183,29 +3001,6 @@
     "scraped_date": "2026-12-09T21:34:46.307040"
   },
   {
-    "id": "ifg1enmhh9",
-    "company": "Southern Water",
-    "programme": "Digital, Data & Technology - Graduate Development Programme",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "Data Science",
-      "Cyber Security",
-      "AI and Machine Learning"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://southernwaterearlycareers.teamtailor.com/jobs/8688568-digital-data-technology-graduate-development-programme?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307045"
-  },
-  {
     "id": "ix6mwalm0u",
     "company": "Qube RT",
     "programme": "2027 - Internship, Software Engineering and Quantitative Development",
@@ -3224,6 +3019,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307055"
+  },
+  {
+    "id": "jjlagm7gpn",
+    "company": "GRAYCE",
+    "programme": "Graduate Data Consultant",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science",
+      "Tech Consulting"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.workable.com/grayce/j/59288B9C95/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:57.185676"
   },
   {
     "id": "jsrbyvn5hf",
@@ -3322,33 +3138,13 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-09-12T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://jobs.bendingspoons.com/positions/69ca9a9ff0efcb3563c31df4?utm_source=Trackr&source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307110"
-  },
-  {
-    "id": "ktbhlgspwr",
-    "company": "Harbour Energy",
-    "programme": "Graduate Cyber Security Analyst",
-    "category": "graduate-programmes",
-    "categories": [
-      "Cyber Security"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-26T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.harbourenergy.com/job/London-Graduate-Cyber-Security-Analyst-SW1W-9SZ/1378413755/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307136"
   },
   {
     "id": "l0iv30fs6j",
@@ -3382,7 +3178,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-11-19T00:00:00.000Z",
-    "closing_date": "2026-12-17T00:00:00.000Z",
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://jobs.gatwickairport.com/jobs/vacancy/data-analyst-graduate-4799/4825/description/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -3449,47 +3245,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307200"
-  },
-  {
-    "id": "mrenwxzaoi",
-    "company": "Laing O'Rourke",
-    "programme": "2027 Digital Engineering Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-12T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.laingorourke.com/jobs/search?page=1&query=graduate&dropdown_field_1_uids%5B%5D=422bca3954319d994d06198b1caccf27&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307212"
-  },
-  {
-    "id": "nczpkqzdmx",
-    "company": "Accenture",
-    "programme": "Graduate Programme 2027 - 2027",
-    "category": "graduate-programmes",
-    "categories": [
-      "Tech Consulting"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-05T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://accenture.pinpointhq.com/en/united-kingdom?search=graduate+programme&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "No",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307232"
   },
   {
     "id": "ndsd81kxg6",
@@ -3571,27 +3326,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307257"
-  },
-  {
-    "id": "o2612fcs0i",
-    "company": "Laing O'Rourke",
-    "programme": "2027 IT Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-12T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.laingorourke.com/jobs/search?page=1&query=graduate&dropdown_field_1_uids%5B%5D=0bfed7e4264ece144ef4c78c8d0c4ed2&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307262"
   },
   {
     "id": "p2tfiak64s",
@@ -3734,6 +3468,29 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307385"
+  },
+  {
+    "id": "rf4e7mz9r7",
+    "company": "Blockchain.com",
+    "programme": "Early Careers Program 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://job-boards.greenhouse.io/blockchain/jobs/8379726?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:57.186044"
   },
   {
     "id": "rrqw67hy0i",
@@ -4279,27 +4036,6 @@
     "scraped_date": "2026-12-09T21:34:46.307750"
   },
   {
-    "id": "yrbkxn0fw4",
-    "company": "Shell",
-    "programme": "Information & Digital Technology Graduate Programme 2027",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "Promoted"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-11T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Information---Digital-Technology--IDT----Shell-Graduate-Programme-2027---United-Kingdom_R210016?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307775"
-  },
-  {
     "id": "z0jyatfdal",
     "company": "CGI",
     "programme": "Technical Graduate - Cloud Engineer - 2027",
@@ -4503,6 +4239,24 @@
     "scraped_date": "2026-12-09T21:34:57.716799"
   },
   {
+    "id": "b9hmme5fhi",
+    "company": "HSBC",
+    "programme": "Sheffield Tech Insight Programme",
+    "category": "spring-weeks",
+    "categories": [],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-11-07T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Tech_2027&utm_medium=tracker",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:44:06.020642"
+  },
+  {
     "id": "eb4zgd2vk4",
     "company": "PA Consulting",
     "programme": "2027 PA Futures - Women in Tech",
@@ -4609,6 +4363,24 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:57.716865"
+  },
+  {
+    "id": "xn49w4d0so",
+    "company": "HSBC",
+    "programme": "Women in Technology - Insight Programme",
+    "category": "spring-weeks",
+    "categories": [],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-11-07T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Women-in-Technology-Women-who-code-Insight-Programme-S1-4NB/1376922757/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Tech_2027&utm_medium=tracker",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:44:06.020786"
   },
   {
     "id": "yjasvasyxd",

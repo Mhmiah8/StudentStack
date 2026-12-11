@@ -32,7 +32,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-11-07T00:00:00.000Z",
-    "closing_date": "2027-01-02T00:00:00.000Z",
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://www.wellsfargojobs.com/en/jobs/r-581607/technology-internship-program/?publisher=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -82,26 +82,6 @@
     "scraped_date": "2026-12-09T21:34:26.778883"
   },
   {
-    "id": "3ie5vdu36x",
-    "company": "Scale AI",
-    "programme": "Software Engineering Intern (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-13T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730846005?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.778899"
-  },
-  {
     "id": "58tk74zd6o",
     "company": "Addepar",
     "programme": "Data Intern - Summer 2027",
@@ -142,27 +122,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.778932"
-  },
-  {
-    "id": "7exywj6p73",
-    "company": "Roku",
-    "programme": "Software Engineering Internship Program (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "AI and Machine Learning",
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://www.weareroku.com/jobs/search?page=1&country_codes%5B%5D=GB&query=%22summer+2027%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.778961"
   },
   {
     "id": "8i3mkzmamq",
@@ -450,28 +409,6 @@
     "scraped_date": "2026-12-09T21:34:26.779151"
   },
   {
-    "id": "eocg5pmccj",
-    "company": "EY",
-    "programme": "EY-Parthenon Summer Internship 2027",
-    "category": "summer-internships",
-    "categories": [
-      "Tech Consulting",
-      "Data Science",
-      "AI and Machine Learning"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-15T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D41%26business-area%5B%5D%3D312%26sub-business-area%5B%5D%3D327%26sub-business-area%5B%5D%3D97&paged=0&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779179"
-  },
-  {
     "id": "ezkl5odb9f",
     "company": "Balyasny Asset Management",
     "programme": "Software Engineering (Summer Internship)",
@@ -594,27 +531,6 @@
     "scraped_date": "2026-12-09T21:34:26.779237"
   },
   {
-    "id": "g0ybbmlvy8",
-    "company": "Roku",
-    "programme": "AI Engineering Internship Program (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "AI and Machine Learning",
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://www.weareroku.com/jobs/search?page=1&country_codes%5B%5D=GB&query=%22summer+2027%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779249"
-  },
-  {
     "id": "g5z3d240ue",
     "company": "Citadel",
     "programme": "Software Engineer - Intern (Europe)",
@@ -706,7 +622,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-10-08T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8867730002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
     "format": null,
     "eligibility": null,
@@ -741,7 +657,8 @@
     "programme": "Summer Placement - Data Analyst",
     "category": "summer-internships",
     "categories": [
-      "Software Engineering"
+      "Data Science",
+      "Cyber Security"
     ],
     "season": "2027",
     "region": "UK",
@@ -837,26 +754,6 @@
     "scraped_date": "2026-12-09T21:34:26.779390"
   },
   {
-    "id": "l0cnl0yc33",
-    "company": "SAS",
-    "programme": "Software Developer - 2027 Summer Internship",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-26T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://global-sas.icims.com/jobs/42731/software-developer-intern--2027-glasgow-summer-r%26d-internship/job?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779419"
-  },
-  {
     "id": "l2ciixx399",
     "company": "Palantir",
     "programme": "Software Engineer, Internship",
@@ -930,7 +827,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-11-18T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-14T00:00:00.000Z",
     "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250538/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
     "format": null,
     "eligibility": null,
@@ -1182,26 +1079,6 @@
     "scraped_date": "2026-12-09T21:34:26.779566"
   },
   {
-    "id": "oms7jd6k39",
-    "company": "Nutanix",
-    "programme": "Software Engineering Intern (Summer 2027)",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.nutanix.com/en/jobs/32980/software-engineering-intern-summer-2027/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779569"
-  },
-  {
     "id": "op4yxn3ves",
     "company": "TPP",
     "programme": "Summer Internship - Software Developer",
@@ -1222,27 +1099,6 @@
     "scraped_date": "2026-12-09T21:34:26.779572"
   },
   {
-    "id": "opdyj72fo7",
-    "company": "Visa",
-    "programme": "Software Engineer Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Data Science",
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-12T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers?q=%22software+engineer+intern%22&jobFamily=2745bc1368021016a99151158b7a3a64&locationCountry=29247e57dbaf46fb855b224e03170bc7&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779575"
-  },
-  {
     "id": "ot9fn8ilmy",
     "company": "Apple",
     "programme": "Camera Software (Intern)",
@@ -1261,26 +1117,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.779582"
-  },
-  {
-    "id": "otm1vvt381",
-    "company": "Verisk",
-    "programme": "2027 Summer Internship Program - Integration Analyst Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-26T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779585"
   },
   {
     "id": "ovz9c0vgx3",
@@ -1314,7 +1150,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-09-17T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-12T00:00:00.000Z",
     "url": "https://www.epicgames.com/site/careers/jobs/6163851004?lang=en-US&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -1383,26 +1219,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.779634"
-  },
-  {
-    "id": "q6pqndt2zx",
-    "company": "IBM",
-    "programme": "Data Insights, Analytics & Technology Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-09T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138998&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779643"
   },
   {
     "id": "qhq0lohbtv",
@@ -1565,26 +1381,6 @@
     "scraped_date": "2026-12-09T21:34:26.779719"
   },
   {
-    "id": "sl2xxrkodh",
-    "company": "Expedia",
-    "programme": "Software Development Engineering Intern 2027",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-13T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/private/details/Applied-Science-Intern---Masters---2027---London_R-110540?workerSubType=c553432013ba103b0b56537ed4c71d12&locations=c553432013ba103bbc5cdb239b2d53be&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779744"
-  },
-  {
     "id": "t4367rs50l",
     "company": "EY",
     "programme": "Technology Risk Summer Internship - 2027",
@@ -1688,9 +1484,9 @@
     "scraped_date": "2026-12-09T21:34:26.779808"
   },
   {
-    "id": "vx57m7vdgn",
-    "company": "RBC Capital Markets",
-    "programme": "2027 Summer Analyst - Quantitative Technology Services",
+    "id": "vdcbqy5xab",
+    "company": "Nordic Semiconductor",
+    "programme": "Summer Internship 2027 - Wi-Fi SoC Software",
     "category": "summer-internships",
     "categories": [
       "Software Engineering"
@@ -1698,14 +1494,14 @@
     "season": "2027",
     "region": "UK",
     "locations": "UK",
-    "opening_date": "2026-09-11T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://rbccmgraduates.gtisolutions.co.uk/2027-summer-analyst---quantitative-technology-services/399/viewdetails?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": "2027-01-31T00:00:00.000Z",
+    "url": "https://careers.nordicsemi.com/jobs/8854498-summer-internship-2027-wi-fi-soc-software-uk?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779850"
+    "scraped_date": "2026-12-11T22:43:37.226479"
   },
   {
     "id": "whfx1phw0f",
@@ -1857,7 +1653,8 @@
     "programme": "Summer Placement - Cyber",
     "category": "summer-internships",
     "categories": [
-      "Software Engineering"
+      "Data Science",
+      "Cyber Security"
     ],
     "season": "2027",
     "region": "UK",

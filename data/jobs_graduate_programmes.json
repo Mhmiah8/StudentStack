@@ -42,66 +42,6 @@
     "scraped_date": "2026-12-09T21:34:46.306498"
   },
   {
-    "id": "0b6ev6d3nq",
-    "company": "HR Wallingford",
-    "programme": "Graduate Software Developer",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-20T00:00:00.000Z",
-    "closing_date": "2026-12-18T00:00:00.000Z",
-    "url": "https://job-boards.eu.greenhouse.io/hrwallingford/jobs/5042719101?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306503"
-  },
-  {
-    "id": "0dsb55u2n4",
-    "company": "Frontier Economics",
-    "programme": "2027 Junior Data Scientist",
-    "category": "graduate-programmes",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-30T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://frontiereconomics.wd3.myworkdayjobs.com/en-US/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306508"
-  },
-  {
-    "id": "305rxyv5ro",
-    "company": "Clearwater Analytics",
-    "programme": "Associate Software Development Engineer (June 2027)",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/jobs?q=%22Associate+Software+Development+Engineer+%28June+2027+Start+Date%29%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306541"
-  },
-  {
     "id": "3xsgkct961",
     "company": "BAE Systems",
     "programme": "Graduate Software Engineer",
@@ -121,26 +61,6 @@
     "cv_required": "No",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306549"
-  },
-  {
-    "id": "4jpoioryyq",
-    "company": "Stripe",
-    "programme": "Software Engineer, New Grad",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-08-31T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://stripe.com/careers/listing/software-engineer-new-grad/8130930?gh_jid=8130930&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306558"
   },
   {
     "id": "4nergawvuv",
@@ -186,9 +106,9 @@
     "scraped_date": "2026-12-09T21:34:46.306571"
   },
   {
-    "id": "52niwnen5s",
-    "company": "Instil Software",
-    "programme": "Graduate Agentic Software Engineer - 2027",
+    "id": "5aj6ljo9io",
+    "company": "IBM",
+    "programme": "Graduate Back-End Developer",
     "category": "graduate-programmes",
     "categories": [
       "Software Engineering"
@@ -196,14 +116,14 @@
     "season": "2027",
     "region": "UK",
     "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://jobs.ashbyhq.com/instil/5d2b8cc5-1276-4993-a407-ed502cd79fc8?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148560&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306574"
+    "scraped_date": "2026-12-11T22:43:57.185083"
   },
   {
     "id": "637t4ee2qs",
@@ -224,26 +144,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306596"
-  },
-  {
-    "id": "7k5qldl0us",
-    "company": "Aon",
-    "programme": "Graduate Programme 2027 - Data Solutions (Wealth Solutions)",
-    "category": "graduate-programmes",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-26T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://jobs.aon.com/jobs/108020?lang=en-us&previousLocale=en-US&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306617"
   },
   {
     "id": "7ny7y5n0tq",
@@ -642,26 +542,6 @@
     "scraped_date": "2026-12-09T21:34:46.306915"
   },
   {
-    "id": "enn68qdlq5",
-    "company": "Arnold Clark",
-    "programme": "Graduate Cyber Security Analyst",
-    "category": "graduate-programmes",
-    "categories": [
-      "Cyber Security"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-06T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.arnoldclark.com/job/graduate-cyber-security-analyst-92632.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306918"
-  },
-  {
     "id": "etj3b48h53",
     "company": "Thales",
     "programme": "2027 Software Engineering Graduate",
@@ -680,6 +560,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306926"
+  },
+  {
+    "id": "fglugs8zah",
+    "company": "GRAYCE",
+    "programme": "Graduate Technology Consultant",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science",
+      "Tech Consulting"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-04T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.workable.com/grayce/j/45A13392FB/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:57.185481"
   },
   {
     "id": "fj7210ewjt",
@@ -822,29 +723,6 @@
     "scraped_date": "2026-12-09T21:34:46.307040"
   },
   {
-    "id": "ifg1enmhh9",
-    "company": "Southern Water",
-    "programme": "Digital, Data & Technology - Graduate Development Programme",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "Data Science",
-      "Cyber Security",
-      "AI and Machine Learning"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://southernwaterearlycareers.teamtailor.com/jobs/8688568-digital-data-technology-graduate-development-programme?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307045"
-  },
-  {
     "id": "ix6mwalm0u",
     "company": "Qube RT",
     "programme": "2027 - Internship, Software Engineering and Quantitative Development",
@@ -863,6 +741,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307055"
+  },
+  {
+    "id": "jjlagm7gpn",
+    "company": "GRAYCE",
+    "programme": "Graduate Data Consultant",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science",
+      "Tech Consulting"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.workable.com/grayce/j/59288B9C95/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:57.185676"
   },
   {
     "id": "jsrbyvn5hf",
@@ -961,33 +860,13 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-09-12T00:00:00.000Z",
-    "closing_date": null,
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://jobs.bendingspoons.com/positions/69ca9a9ff0efcb3563c31df4?utm_source=Trackr&source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307110"
-  },
-  {
-    "id": "ktbhlgspwr",
-    "company": "Harbour Energy",
-    "programme": "Graduate Cyber Security Analyst",
-    "category": "graduate-programmes",
-    "categories": [
-      "Cyber Security"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-26T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.harbourenergy.com/job/London-Graduate-Cyber-Security-Analyst-SW1W-9SZ/1378413755/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307136"
   },
   {
     "id": "l0iv30fs6j",
@@ -1021,7 +900,7 @@
     "region": "UK",
     "locations": "UK",
     "opening_date": "2026-11-19T00:00:00.000Z",
-    "closing_date": "2026-12-17T00:00:00.000Z",
+    "closing_date": "2026-12-13T00:00:00.000Z",
     "url": "https://jobs.gatwickairport.com/jobs/vacancy/data-analyst-graduate-4799/4825/description/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
     "format": null,
     "eligibility": null,
@@ -1088,47 +967,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307200"
-  },
-  {
-    "id": "mrenwxzaoi",
-    "company": "Laing O'Rourke",
-    "programme": "2027 Digital Engineering Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-12T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.laingorourke.com/jobs/search?page=1&query=graduate&dropdown_field_1_uids%5B%5D=422bca3954319d994d06198b1caccf27&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307212"
-  },
-  {
-    "id": "nczpkqzdmx",
-    "company": "Accenture",
-    "programme": "Graduate Programme 2027 - 2027",
-    "category": "graduate-programmes",
-    "categories": [
-      "Tech Consulting"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-05T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://accenture.pinpointhq.com/en/united-kingdom?search=graduate+programme&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "No",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307232"
   },
   {
     "id": "ndsd81kxg6",
@@ -1210,27 +1048,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307257"
-  },
-  {
-    "id": "o2612fcs0i",
-    "company": "Laing O'Rourke",
-    "programme": "2027 IT Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-12T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://careers.laingorourke.com/jobs/search?page=1&query=graduate&dropdown_field_1_uids%5B%5D=0bfed7e4264ece144ef4c78c8d0c4ed2&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307262"
   },
   {
     "id": "p2tfiak64s",
@@ -1373,6 +1190,29 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307385"
+  },
+  {
+    "id": "rf4e7mz9r7",
+    "company": "Blockchain.com",
+    "programme": "Early Careers Program 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://job-boards.greenhouse.io/blockchain/jobs/8379726?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-11T22:43:57.186044"
   },
   {
     "id": "rrqw67hy0i",
@@ -1916,27 +1756,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307750"
-  },
-  {
-    "id": "yrbkxn0fw4",
-    "company": "Shell",
-    "programme": "Information & Digital Technology Graduate Programme 2027",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "Promoted"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-11T00:00:00.000Z",
-    "closing_date": "2026-12-11T00:00:00.000Z",
-    "url": "https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Information---Digital-Technology--IDT----Shell-Graduate-Programme-2027---United-Kingdom_R210016?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307775"
   },
   {
     "id": "z0jyatfdal",
