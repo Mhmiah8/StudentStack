@@ -1139,26 +1139,6 @@
     "scraped_date": "2026-12-09T21:34:26.779593"
   },
   {
-    "id": "p3f1encxvp",
-    "company": "Epic Games",
-    "programme": "Web Engineer Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-17T00:00:00.000Z",
-    "closing_date": "2026-12-12T00:00:00.000Z",
-    "url": "https://www.epicgames.com/site/careers/jobs/6163851004?lang=en-US&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779604"
-  },
-  {
     "id": "p8wodks9hk",
     "company": "IMC Trading",
     "programme": "Machine Learning Research Intern - Summer 2027",
@@ -1729,26 +1709,6 @@
     "scraped_date": "2026-12-09T21:34:26.780027"
   },
   {
-    "id": "29w3vzeyip",
-    "company": "IBM",
-    "programme": "Software Developer Intern 2027 (12 month Placement)",
-    "category": "industrial-placements",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-12-03T00:00:00.000Z",
-    "closing_date": "2026-12-12T00:00:00.000Z",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855506"
-  },
-  {
     "id": "7ro5u80om7",
     "company": "Cummins",
     "programme": "Placement Student - Data Analytics",
@@ -2299,27 +2259,6 @@
     "scraped_date": "2026-12-09T21:34:46.306492"
   },
   {
-    "id": "07t2ypciu4",
-    "company": "SEFE",
-    "programme": "Graduate - Software Engineering",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-12T00:00:00.000Z",
-    "closing_date": "2026-12-12T00:00:00.000Z",
-    "url": "https://careers.sefe.eu/job/Graduate-Software-Engineering-%28mfd%29/1566-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306498"
-  },
-  {
     "id": "3xsgkct961",
     "company": "BAE Systems",
     "programme": "Graduate Software Engineer",
@@ -2631,6 +2570,26 @@
     "cv_required": "No",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306754"
+  },
+  {
+    "id": "bwjcls973o",
+    "company": "Longshot Systems",
+    "programme": "Graduate Machine Learning Researcher",
+    "category": "graduate-programmes",
+    "categories": [
+      "AI and Machine Learning"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-12T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.workable.com/longshot-systems-ltd/j/EA27D81554/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-12T21:24:11.494011"
   },
   {
     "id": "bwlnjk0qv9",

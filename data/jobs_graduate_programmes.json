@@ -21,27 +21,6 @@
     "scraped_date": "2026-12-09T21:34:46.306492"
   },
   {
-    "id": "07t2ypciu4",
-    "company": "SEFE",
-    "programme": "Graduate - Software Engineering",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-12T00:00:00.000Z",
-    "closing_date": "2026-12-12T00:00:00.000Z",
-    "url": "https://careers.sefe.eu/job/Graduate-Software-Engineering-%28mfd%29/1566-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306498"
-  },
-  {
     "id": "3xsgkct961",
     "company": "BAE Systems",
     "programme": "Graduate Software Engineer",
@@ -353,6 +332,26 @@
     "cv_required": "No",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306754"
+  },
+  {
+    "id": "bwjcls973o",
+    "company": "Longshot Systems",
+    "programme": "Graduate Machine Learning Researcher",
+    "category": "graduate-programmes",
+    "categories": [
+      "AI and Machine Learning"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-12T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://apply.workable.com/longshot-systems-ltd/j/EA27D81554/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-12T21:24:11.494011"
   },
   {
     "id": "bwlnjk0qv9",

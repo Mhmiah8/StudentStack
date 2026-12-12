@@ -1,25 +1,5 @@
 [
   {
-    "id": "29w3vzeyip",
-    "company": "IBM",
-    "programme": "Software Developer Intern 2027 (12 month Placement)",
-    "category": "industrial-placements",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-12-03T00:00:00.000Z",
-    "closing_date": "2026-12-12T00:00:00.000Z",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855506"
-  },
-  {
     "id": "7ro5u80om7",
     "company": "Cummins",
     "programme": "Placement Student - Data Analytics",
