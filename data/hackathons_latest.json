@@ -1,23 +1,5 @@
 [
   {
-    "name": "Algosoup FDE Hackathon",
-    "date": "2026-12-13T09:00:00.000Z",
-    "end_date": "2026-12-13T13:00:00.000Z",
-    "location": "Corgi Cafe, 74 Great Eastern St, London EC2A 3JL, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/3us4w42d",
-    "hosts": [
-      "Arham Shuaib",
-      "Tavily Events",
-      "Claudia Maggi"
-    ],
-    "attendee_count": 65,
-    "scraped_date": "2026-12-12T21:24:34.779084"
-  },
-  {
     "name": "Campaign Lab Christmas Hack Night!",
     "date": "2026-12-14T19:00:00.000Z",
     "end_date": "2026-12-14T22:00:00.000Z",
@@ -30,8 +12,8 @@
     "hosts": [
       "Noam"
     ],
-    "attendee_count": 40,
-    "scraped_date": "2026-12-12T21:24:28.965198"
+    "attendee_count": 39,
+    "scraped_date": "2026-12-13T20:44:18.416755"
   },
   {
     "name": "Buildathon London by MongoDB & HYPE",
@@ -49,7 +31,7 @@
       "Maja Brlek"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-12T21:24:28.965222"
+    "scraped_date": "2026-12-13T20:44:18.416779"
   },
   {
     "name": "Pathfounders Winter Party | An Evening for Europe’s Tech Builders",
@@ -67,7 +49,7 @@
       "Encode Club"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-12T21:24:28.965250"
+    "scraped_date": "2026-12-13T20:44:18.416820"
   },
   {
     "name": "Pre-Christmas Hack & Founders Meetup",
@@ -85,7 +67,7 @@
       "May"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-12T21:24:34.779160"
+    "scraped_date": "2026-12-13T20:44:22.854639"
   },
   {
     "name": "How Small Teams Can Crack Content with AI, ft. CodeWords Elena",
@@ -102,7 +84,7 @@
       "CodeWords Events"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-12T21:24:34.779180"
+    "scraped_date": "2026-12-13T20:44:22.854673"
   },
   {
     "name": "kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage",
@@ -119,7 +101,7 @@
       "Daniel"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-12T21:24:28.965296"
+    "scraped_date": "2026-12-13T20:44:18.416865"
   },
   {
     "name": "Codex Shipmas London",
@@ -137,7 +119,7 @@
       "Oscar Falemara"
     ],
     "attendee_count": 4,
-    "scraped_date": "2026-12-12T21:24:34.779195"
+    "scraped_date": "2026-12-13T20:44:22.854690"
   },
   {
     "name": "HackWimbledon December #2",
@@ -154,8 +136,8 @@
       "Neil Lambeth",
       "Andy Piper"
     ],
-    "attendee_count": 3,
-    "scraped_date": "2026-12-12T21:24:28.965327"
+    "attendee_count": 5,
+    "scraped_date": "2026-12-13T20:44:18.416882"
   },
   {
     "name": "DATE TBC - Build Night London - Collabor8 x Base44",
@@ -172,7 +154,7 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-12T21:24:28.965336"
+    "scraped_date": "2026-12-13T20:44:18.416894"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -188,7 +170,7 @@
       "Noam"
     ],
     "attendee_count": 11,
-    "scraped_date": "2026-12-12T21:24:28.965356"
+    "scraped_date": "2026-12-13T20:44:18.416917"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -207,7 +189,7 @@
       "William Wong"
     ],
     "attendee_count": 81,
-    "scraped_date": "2026-12-12T21:24:28.965385"
+    "scraped_date": "2026-12-13T20:44:18.416949"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -224,7 +206,7 @@
       "Matt Lucas"
     ],
     "attendee_count": 4,
-    "scraped_date": "2026-12-12T21:24:34.779244"
+    "scraped_date": "2026-12-13T20:44:22.854745"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -242,6 +224,6 @@
       "Richard Hurtley"
     ],
     "attendee_count": 6,
-    "scraped_date": "2026-12-12T21:24:34.779258"
+    "scraped_date": "2026-12-13T20:44:22.854762"
   }
 ]

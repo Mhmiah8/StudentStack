@@ -844,30 +844,6 @@
     "scraped_date": "2026-12-09T21:34:46.307106"
   },
   {
-    "id": "kiv3hs06y7",
-    "company": "Bending Spoons",
-    "programme": "Graduate security engineer",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "Promoted",
-      "Data Science",
-      "AI and Machine Learning",
-      "Cyber Security"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-12T00:00:00.000Z",
-    "closing_date": "2026-12-13T00:00:00.000Z",
-    "url": "https://jobs.bendingspoons.com/positions/69ca9a9ff0efcb3563c31df4?utm_source=Trackr&source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307110"
-  },
-  {
     "id": "l0iv30fs6j",
     "company": "Midsummer Energy",
     "programme": "Graduate Software Developer",
@@ -886,26 +862,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307144"
-  },
-  {
-    "id": "lh6mlnq34z",
-    "company": "Gatwick Airport",
-    "programme": "Data Analyst Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-19T00:00:00.000Z",
-    "closing_date": "2026-12-13T00:00:00.000Z",
-    "url": "https://jobs.gatwickairport.com/jobs/vacancy/data-analyst-graduate-4799/4825/description/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307156"
   },
   {
     "id": "lm9x7zduzq",

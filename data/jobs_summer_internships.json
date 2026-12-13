@@ -21,26 +21,6 @@
     "scraped_date": "2026-12-09T21:34:26.778856"
   },
   {
-    "id": "0gopq6a9kx",
-    "company": "Wells Fargo",
-    "programme": "Technology Internship Program",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-07T00:00:00.000Z",
-    "closing_date": "2026-12-13T00:00:00.000Z",
-    "url": "https://www.wellsfargojobs.com/en/jobs/r-581607/technology-internship-program/?publisher=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.778870"
-  },
-  {
     "id": "1p8thp0dhe",
     "company": "Apple",
     "programme": "Software Engineer Internship, Apple Services",
@@ -611,26 +591,6 @@
     "scraped_date": "2026-12-09T21:34:26.779298"
   },
   {
-    "id": "hghu3tctkd",
-    "company": "Capstone",
-    "programme": "Summer 2027 - Risk Tech Internship",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-10-08T00:00:00.000Z",
-    "closing_date": "2026-12-13T00:00:00.000Z",
-    "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8867730002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779309"
-  },
-  {
     "id": "ih0gl73ep0",
     "company": "NatWest Markets",
     "programme": "Engineering - Internship",
@@ -834,6 +794,26 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.779463"
+  },
+  {
+    "id": "lypiiz16nn",
+    "company": "Woven by Toyota",
+    "programme": "Software Engineer, Data Search (Internship)",
+    "category": "summer-internships",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-13T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&lever-source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-13T20:43:41.416161"
   },
   {
     "id": "m5wnsbvo9n",
