@@ -488,6 +488,27 @@
     "scraped_date": "2026-12-09T21:34:34.856160"
   },
   {
+    "id": "xbjrto3r9n",
+    "company": "CFC",
+    "programme": "Technology Industrial Placement - 2027",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-15T00:00:00.000Z",
+    "closing_date": "2027-01-14T00:00:00.000Z",
+    "url": "https://cfc.pinpointhq.com/en/postings/a85026bd-8ece-447d-b1c4-79c69975e37d?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-15T00:06:49.413462"
+  },
+  {
     "id": "xfb4hs28th",
     "company": "Keysight",
     "programme": "Software Development Placement",
@@ -506,6 +527,26 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-11T22:43:46.495154"
+  },
+  {
+    "id": "yyx3r7tvs3",
+    "company": "Taylor Hobson",
+    "programme": "Student Placement - Software Engineer",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-15T00:06:49.413481"
   },
   {
     "id": "ze5z14mgb4",
@@ -527,5 +568,26 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-11T22:43:46.495187"
+  },
+  {
+    "id": "zjux703elh",
+    "company": "Seagate Technology",
+    "programme": "AI Machine Learning Intern",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": "2027-01-22T00:00:00.000Z",
+    "url": "https://seagatecareers.com/job/AI-Machine-Learning-Intern/15647-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-15T00:06:49.413487"
   }
 ]
