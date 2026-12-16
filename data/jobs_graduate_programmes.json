@@ -166,27 +166,6 @@
     "scraped_date": "2026-12-09T21:34:46.306625"
   },
   {
-    "id": "9ajmlk7g17",
-    "company": "SEFE",
-    "programme": "Graduate - Application Support",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-16T00:00:00.000Z",
-    "closing_date": "2026-12-16T00:00:00.000Z",
-    "url": "https://careers.sefe.eu/job/Graduate-Application-Support-%28mfd%29/1565-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306652"
-  },
-  {
     "id": "9wfx8e9pwf",
     "company": "Quadrature",
     "programme": "Quantitative Developer",
@@ -1191,27 +1170,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307389"
-  },
-  {
-    "id": "rynj1z8x14",
-    "company": "SEFE",
-    "programme": "Graduate - Analyst, Technology Risk & Assurance",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-16T00:00:00.000Z",
-    "closing_date": "2026-12-16T00:00:00.000Z",
-    "url": "https://careers.sefe.eu/job/Graduate-Analyst%2C-Technology-Risk-&amp;-Assurance-%28mfd%29/1574-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307403"
   },
   {
     "id": "s80zmq4to4",
