@@ -2280,6 +2280,49 @@
     "scraped_date": "2026-12-09T21:34:46.306492"
   },
   {
+    "id": "18iy0196m6",
+    "company": "Raytheon",
+    "programme": "Graduate Embedded Software Engineer 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://careers.rtx.com/global/en/job/01891472/Graduate-Embedded-Software-Engineer-GDP-September-2027-Start?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.293123"
+  },
+  {
+    "id": "3xe1dglpi2",
+    "company": "QinetiQ",
+    "programme": "IT Server Engineer Graduate 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-29T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Malvern-IT-Server-Engineer-Graduate-UKI-2027-Engl/1466753933/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.293162"
+  },
+  {
     "id": "3xsgkct961",
     "company": "BAE Systems",
     "programme": "Graduate Software Engineer",
@@ -2650,6 +2693,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.306825"
+  },
+  {
+    "id": "cyzr2du3ix",
+    "company": "Bank of England",
+    "programme": "2027 Graduate Development Programme - Data",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-06T00:00:00.000Z",
+    "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs?keyword=2027+Graduate+Development+Programme+-+Data&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.293475"
   },
   {
     "id": "dbqe60y6fe",
@@ -3385,6 +3449,29 @@
     "scraped_date": "2026-12-09T21:34:46.307385"
   },
   {
+    "id": "r7xtmjel80",
+    "company": "QinetiQ",
+    "programme": "Cyber Engineering & Cryptography Graduate 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-29T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Malvern-Cyber-Engineering-&-Cryptography-Graduate-UKI-2027-Engl/1466775833/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.294143"
+  },
+  {
     "id": "rf4e7mz9r7",
     "company": "Blockchain.com",
     "programme": "Early Careers Program 2027",
@@ -3406,6 +3493,26 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-11T22:43:57.186044"
+  },
+  {
+    "id": "rojfrakou8",
+    "company": "Barclays",
+    "programme": "2027 Data Science Graduate Programme",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-31T00:00:00.000Z",
+    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.294155"
   },
   {
     "id": "rrqw67hy0i",
@@ -3801,6 +3908,29 @@
     "scraped_date": "2026-12-09T21:34:46.307661"
   },
   {
+    "id": "x6y9xo6s6l",
+    "company": "QinetiQ",
+    "programme": "Cyber Risk Advisor Graduate 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-11T00:00:00.000Z",
+    "closing_date": "2027-01-24T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Portsmouth-Cyber-Risk-Advisor-Graduate-UKI-2027-Engl/1466776133/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.294505"
+  },
+  {
     "id": "xhbs46y0qm",
     "company": "Qube RT",
     "programme": "2027 Internship - Security Engineering",
@@ -3905,6 +4035,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307739"
+  },
+  {
+    "id": "y70lk3b7v9",
+    "company": "Bank of England",
+    "programme": "2027 Graduate Development Programme - Technology",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-06T00:00:00.000Z",
+    "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/3028/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-16T16:34:40.294586"
   },
   {
     "id": "yafh5uvnby",

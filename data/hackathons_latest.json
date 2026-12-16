@@ -1,25 +1,5 @@
 [
   {
-    "name": "Pre-Christmas Hack & Founders Meetup",
-    "date": "2026-12-16T10:00:00.000Z",
-    "end_date": "2026-12-16T18:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/ukai-4vid",
-    "hosts": [
-      "Imperial FinTech & Blockchain",
-      "ming",
-      "May",
-      "Cognition",
-      "Modal"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-16T01:48:48.485194"
-  },
-  {
     "name": "How Small Teams Can Crack Content with AI, ft. CodeWords Elena",
     "date": "2026-12-16T18:30:00.000Z",
     "end_date": "2026-12-16T21:30:00.000Z",
@@ -34,7 +14,7 @@
       "CodeWords Events"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T01:48:48.485239"
+    "scraped_date": "2026-12-16T16:35:00.846473"
   },
   {
     "name": "kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage",
@@ -51,7 +31,7 @@
       "Daniel"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T01:48:42.984133"
+    "scraped_date": "2026-12-16T16:34:56.283817"
   },
   {
     "name": "Codex Shipmas London",
@@ -68,8 +48,8 @@
       "Thomas Michael Mann",
       "Oscar Falemara"
     ],
-    "attendee_count": 91,
-    "scraped_date": "2026-12-16T01:48:48.485265"
+    "attendee_count": 225,
+    "scraped_date": "2026-12-16T16:35:00.846507"
   },
   {
     "name": "HackWimbledon December #2",
@@ -87,7 +67,26 @@
       "Andy Piper"
     ],
     "attendee_count": 9,
-    "scraped_date": "2026-12-16T01:48:42.984174"
+    "scraped_date": "2026-12-16T16:34:56.283861"
+  },
+  {
+    "name": "build night #4",
+    "date": "2026-12-22T18:00:00.000Z",
+    "end_date": "2026-12-22T21:15:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/buildnight4",
+    "hosts": [
+      "Deen Developers",
+      "Collective Continuum",
+      "Hulm Club",
+      "Alamin S"
+    ],
+    "attendee_count": 7,
+    "scraped_date": "2026-12-16T16:34:56.283884"
   },
   {
     "name": "DATE TBC - Build Night London - Collabor8 x Base44",
@@ -104,7 +103,7 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T01:48:42.984193"
+    "scraped_date": "2026-12-16T16:34:56.283897"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -120,7 +119,7 @@
       "Noam"
     ],
     "attendee_count": 20,
-    "scraped_date": "2026-12-16T01:48:42.984228"
+    "scraped_date": "2026-12-16T16:34:56.283932"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -139,7 +138,7 @@
       "William Wong"
     ],
     "attendee_count": 96,
-    "scraped_date": "2026-12-16T01:48:42.984261"
+    "scraped_date": "2026-12-16T16:34:56.283991"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -155,8 +154,8 @@
       "Maria van der Poel",
       "Matt Lucas"
     ],
-    "attendee_count": 5,
-    "scraped_date": "2026-12-16T01:48:48.485361"
+    "attendee_count": 6,
+    "scraped_date": "2026-12-16T16:35:00.846586"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -174,7 +173,7 @@
       "Richard Hurtley"
     ],
     "attendee_count": 6,
-    "scraped_date": "2026-12-16T01:48:48.485389"
+    "scraped_date": "2026-12-16T16:35:00.846612"
   },
   {
     "name": "PQC for Business: Building Your Organisation’s Quantum-Security Strategy",
@@ -191,7 +190,7 @@
       "Anna Beata Kalisz Hedegaard"
     ],
     "attendee_count": 14,
-    "scraped_date": "2026-12-16T01:48:42.984296"
+    "scraped_date": "2026-12-16T16:34:56.284031"
   },
   {
     "name": "AI Builders London - Jan 20",
@@ -207,39 +206,6 @@
       "AI Builders"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T01:48:48.485408"
-  },
-  {
-    "name": "Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill",
-    "date": "2027-01-21T17:30:00.000Z",
-    "end_date": "2027-01-21T20:00:00.000Z",
-    "location": "The Brew Eagle House – Coworking Space & Office Space, Shoreditch, Eagle House, 163 City Rd, London EC1V 1NR, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/ydzsu4ke",
-    "hosts": [
-      "Anurag Jain",
-      "The Brew"
-    ],
-    "attendee_count": 78,
-    "scraped_date": "2026-12-16T01:48:48.485443"
-  },
-  {
-    "name": "💙 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
-    "date": "2027-01-21T18:00:00.000Z",
-    "end_date": "2027-01-21T20:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/wmly44v4",
-    "hosts": [
-      "Ellie Tahmasebi"
-    ],
-    "attendee_count": 47,
-    "scraped_date": "2026-12-16T01:48:48.485458"
+    "scraped_date": "2026-12-16T16:35:00.846628"
   }
 ]
