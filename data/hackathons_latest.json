@@ -1,25 +1,8 @@
 [
   {
-    "name": "How Small Teams Can Crack Content with AI, ft. CodeWords Elena",
-    "date": "2026-12-16T18:30:00.000Z",
-    "end_date": "2026-12-16T21:30:00.000Z",
-    "location": "Clutha House, 10 Storey's Gate, London SW1P 3AY, UK",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/8814yt98",
-    "hosts": [
-      "sequel",
-      "CodeWords Events"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-16T16:35:00.846473"
-  },
-  {
     "name": "kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage",
-    "date": "2026-12-17T13:00:00.000Z",
-    "end_date": "2026-12-17T21:00:00.000Z",
+    "date": "2026-12-17T14:00:00.000Z",
+    "end_date": "2026-12-17T22:00:00.000Z",
     "location": "",
     "city": "London",
     "country": "United Kingdom",
@@ -28,10 +11,11 @@
     "url": "https://lu.ma/clickh-gqb5",
     "hosts": [
       "ClickHouse Events",
-      "Daniel"
+      "Daniel",
+      "Annelise Loyens"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T16:34:56.283817"
+    "scraped_date": "2026-12-17T12:12:54.811593"
   },
   {
     "name": "Codex Shipmas London",
@@ -48,8 +32,8 @@
       "Thomas Michael Mann",
       "Oscar Falemara"
     ],
-    "attendee_count": 225,
-    "scraped_date": "2026-12-16T16:35:00.846507"
+    "attendee_count": 246,
+    "scraped_date": "2026-12-17T12:12:54.811620"
   },
   {
     "name": "HackWimbledon December #2",
@@ -66,8 +50,8 @@
       "Neil Lambeth",
       "Andy Piper"
     ],
-    "attendee_count": 9,
-    "scraped_date": "2026-12-16T16:34:56.283861"
+    "attendee_count": 10,
+    "scraped_date": "2026-12-17T12:12:50.190957"
   },
   {
     "name": "build night #4",
@@ -85,8 +69,8 @@
       "Hulm Club",
       "Alamin S"
     ],
-    "attendee_count": 7,
-    "scraped_date": "2026-12-16T16:34:56.283884"
+    "attendee_count": 9,
+    "scraped_date": "2026-12-17T12:12:50.191025"
   },
   {
     "name": "DATE TBC - Build Night London - Collabor8 x Base44",
@@ -103,7 +87,7 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T16:34:56.283897"
+    "scraped_date": "2026-12-17T12:12:50.191038"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -119,7 +103,7 @@
       "Noam"
     ],
     "attendee_count": 20,
-    "scraped_date": "2026-12-16T16:34:56.283932"
+    "scraped_date": "2026-12-17T12:12:50.191089"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -138,7 +122,7 @@
       "William Wong"
     ],
     "attendee_count": 96,
-    "scraped_date": "2026-12-16T16:34:56.283991"
+    "scraped_date": "2026-12-17T12:12:50.191117"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -155,7 +139,7 @@
       "Matt Lucas"
     ],
     "attendee_count": 6,
-    "scraped_date": "2026-12-16T16:35:00.846586"
+    "scraped_date": "2026-12-17T12:12:54.811684"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -173,7 +157,7 @@
       "Richard Hurtley"
     ],
     "attendee_count": 6,
-    "scraped_date": "2026-12-16T16:35:00.846612"
+    "scraped_date": "2026-12-17T12:12:54.811701"
   },
   {
     "name": "PQC for Business: Building Your Organisation’s Quantum-Security Strategy",
@@ -189,8 +173,8 @@
       "Danette Copestake",
       "Anna Beata Kalisz Hedegaard"
     ],
-    "attendee_count": 14,
-    "scraped_date": "2026-12-16T16:34:56.284031"
+    "attendee_count": 15,
+    "scraped_date": "2026-12-17T12:12:50.191144"
   },
   {
     "name": "AI Builders London - Jan 20",
@@ -206,6 +190,89 @@
       "AI Builders"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-16T16:35:00.846628"
+    "scraped_date": "2026-12-17T12:12:54.811714"
+  },
+  {
+    "name": "CMO Roundtable | From Challenger to Champion: How FinTechs Build Trust, Resilience and Reputation for the Next Stage of Growth",
+    "date": "2027-01-21T09:00:00.000Z",
+    "end_date": "2027-01-21T11:00:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/7tkve9d0",
+    "hosts": [
+      "Roberto Napolitano"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-17T12:12:50.191166"
+  },
+  {
+    "name": "Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill",
+    "date": "2027-01-21T17:30:00.000Z",
+    "end_date": "2027-01-21T20:00:00.000Z",
+    "location": "The Brew Eagle House – Coworking Space & Office Space, Shoreditch, Eagle House, 163 City Rd, London EC1V 1NR, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/ydzsu4ke",
+    "hosts": [
+      "Anurag Jain",
+      "The Brew"
+    ],
+    "attendee_count": 78,
+    "scraped_date": "2026-12-17T12:12:54.811739"
+  },
+  {
+    "name": "💙 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
+    "date": "2027-01-21T18:00:00.000Z",
+    "end_date": "2027-01-21T20:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/wmly44v4",
+    "hosts": [
+      "Ellie Tahmasebi"
+    ],
+    "attendee_count": 47,
+    "scraped_date": "2026-12-17T12:12:54.811749"
+  },
+  {
+    "name": "Kestra London Build Night",
+    "date": "2027-01-21T18:30:00.000Z",
+    "end_date": "2027-01-21T21:00:00.000Z",
+    "location": "Encode Hub, 41 Pitfield St, London N1 6DA, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/encode-m6s7",
+    "hosts": [
+      "Encode Club",
+      "Adam SCHROEDER"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-17T12:12:54.811758"
+  },
+  {
+    "name": "AI GTM Hackathon London",
+    "date": "2027-01-23T11:00:00.000Z",
+    "end_date": "2027-01-23T18:30:00.000Z",
+    "location": "",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/l7d0h93e",
+    "hosts": [
+      "Ali Sohail",
+      "Grona"
+    ],
+    "attendee_count": 3,
+    "scraped_date": "2026-12-17T12:12:54.811766"
   }
 ]

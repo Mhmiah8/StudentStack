@@ -735,6 +735,26 @@
     "scraped_date": "2026-12-09T21:34:26.779425"
   },
   {
+    "id": "l3sj04nmio",
+    "company": "Blackstone",
+    "programme": "2027 Software Engineer Summer Analyst",
+    "category": "summer-internships",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-09-07T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:14.612697"
+  },
+  {
     "id": "l72te2e5dy",
     "company": "G-Research",
     "programme": "Data Science Internship",
@@ -1648,6 +1668,27 @@
     "scraped_date": "2026-12-09T21:34:26.780002"
   },
   {
+    "id": "zrg3ar25an",
+    "company": "Frazer-Nash Consultancy",
+    "programme": "Data Science & Software Engineer Summer Internship",
+    "category": "summer-internships",
+    "categories": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501961586&keywords=Frazer-Nash+Consultancy+summer+placement&origin=SEMANTIC_SEARCH_LANDING_PAGE&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:14.613128"
+  },
+  {
     "id": "zss9mf7rcm",
     "company": "Qube RT",
     "programme": "2027 Internship - Security Engineering",
@@ -1666,6 +1707,51 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.780027"
+  },
+  {
+    "id": "0a7riblqlo",
+    "company": "Motorola Solutions",
+    "programme": "SES Support Operations Analyst - Intern Placement 12 Months",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "Cyber Security",
+      "DevOps and Infrastructure",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-11T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783032"
+  },
+  {
+    "id": "7q04g8g46b",
+    "company": "QinetiQ",
+    "programme": "Data Scientist Year in Industry Placement 2027",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-21T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783110"
   },
   {
     "id": "7ro5u80om7",
@@ -1769,6 +1855,28 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.855674"
+  },
+  {
+    "id": "fhj3sud4nv",
+    "company": "QinetiQ",
+    "programme": "Cyber Year in Industry Placement 2027",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-21T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Malvern-Cyber-Year-in-Industry-Placement-UKI-2027-Engl/1466777733/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783227"
   },
   {
     "id": "fnkohmj14s",
@@ -1910,6 +2018,28 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-11T22:43:46.494751"
+  },
+  {
+    "id": "nu24yh0sky",
+    "company": "QinetiQ",
+    "programme": "Software Engineering Year in Industry 2027",
+    "category": "industrial-placements",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-16T00:00:00.000Z",
+    "closing_date": "2027-01-21T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/search/?createNewAlert=false&q=%22software+engineering+year+in+industry%22&locationsearch=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783362"
   },
   {
     "id": "oz28ejnk7o",
@@ -2056,6 +2186,29 @@
     "scraped_date": "2026-12-09T21:34:34.856085"
   },
   {
+    "id": "touhdurx30",
+    "company": "Motorola Solutions",
+    "programme": "Solutions & Infrastructure Architect Intern - Intern Placement 12 Months",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "Cyber Security",
+      "DevOps and Infrastructure",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-10T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Solutions---Infrastructure-Architect-Intern-----Intern-Placement-12-Months---Summer-27_R69908-1?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783488"
+  },
+  {
     "id": "ualpn6dytd",
     "company": "Visa",
     "programme": "Software Engineer Placement Year",
@@ -2156,6 +2309,29 @@
     "scraped_date": "2026-12-09T21:34:34.856160"
   },
   {
+    "id": "vzkzidhm6l",
+    "company": "Motorola Solutions",
+    "programme": "Cybersecurity & AI Analyst Intern - Intern Placement 12 Months",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "Cyber Security",
+      "DevOps and Infrastructure",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-11T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783549"
+  },
+  {
     "id": "xbjrto3r9n",
     "company": "CFC",
     "programme": "Technology Industrial Placement - 2027",
@@ -2195,6 +2371,29 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-11T22:43:46.495154"
+  },
+  {
+    "id": "y6r7dah49y",
+    "company": "Motorola Solutions",
+    "programme": "Network Security - Intern Placement 12 Months",
+    "category": "industrial-placements",
+    "categories": [
+      "AI and Machine Learning",
+      "Cyber Security",
+      "DevOps and Infrastructure",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-15T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Network-Security---Intern-Placement-12-Months---Summer-27_R70289?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:26.783577"
   },
   {
     "id": "yyx3r7tvs3",
@@ -3951,27 +4150,6 @@
     "scraped_date": "2026-12-09T21:34:46.307682"
   },
   {
-    "id": "xhm09m7gos",
-    "company": "SEFE",
-    "programme": "Graduate - IT Infrastructure",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "IT"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-17T00:00:00.000Z",
-    "url": "https://careers.sefe.eu/job/Graduate-IT-Infrastructure-%28mfd%29/1567-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307685"
-  },
-  {
     "id": "xj6rspxgcm",
     "company": "Compare The Market",
     "programme": "Software Engineering Graduate",
@@ -4320,6 +4498,24 @@
     "scraped_date": "2026-12-09T21:34:57.716810"
   },
   {
+    "id": "ey73om0f2d",
+    "company": "DRW",
+    "programme": "Discover DRW",
+    "category": "spring-weeks",
+    "categories": [],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": "2027-01-22T00:00:00.000Z",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/8485009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:43.753398"
+  },
+  {
     "id": "fqjy35rk13",
     "company": "PwC",
     "programme": "Black Talent in Business",
@@ -4390,6 +4586,24 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:57.716839"
+  },
+  {
+    "id": "llhzug8r7h",
+    "company": "Hudson River Trading",
+    "programme": "Explore HRT",
+    "category": "spring-weeks",
+    "categories": [],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-12T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:43.753427"
   },
   {
     "id": "r65id1pcsc",

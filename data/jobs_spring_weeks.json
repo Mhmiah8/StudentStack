@@ -108,6 +108,24 @@
     "scraped_date": "2026-12-09T21:34:57.716810"
   },
   {
+    "id": "ey73om0f2d",
+    "company": "DRW",
+    "programme": "Discover DRW",
+    "category": "spring-weeks",
+    "categories": [],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": "2027-01-22T00:00:00.000Z",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/8485009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:43.753398"
+  },
+  {
     "id": "fqjy35rk13",
     "company": "PwC",
     "programme": "Black Talent in Business",
@@ -178,6 +196,24 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:57.716839"
+  },
+  {
+    "id": "llhzug8r7h",
+    "company": "Hudson River Trading",
+    "programme": "Explore HRT",
+    "category": "spring-weeks",
+    "categories": [],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-12T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:43.753427"
   },
   {
     "id": "r65id1pcsc",

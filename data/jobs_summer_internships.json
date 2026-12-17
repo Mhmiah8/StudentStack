@@ -735,6 +735,26 @@
     "scraped_date": "2026-12-09T21:34:26.779425"
   },
   {
+    "id": "l3sj04nmio",
+    "company": "Blackstone",
+    "programme": "2027 Software Engineer Summer Analyst",
+    "category": "summer-internships",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-09-07T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:14.612697"
+  },
+  {
     "id": "l72te2e5dy",
     "company": "G-Research",
     "programme": "Data Science Internship",
@@ -1646,6 +1666,27 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:26.780002"
+  },
+  {
+    "id": "zrg3ar25an",
+    "company": "Frazer-Nash Consultancy",
+    "programme": "Data Science & Software Engineer Summer Internship",
+    "category": "summer-internships",
+    "categories": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-14T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501961586&keywords=Frazer-Nash+Consultancy+summer+placement&origin=SEMANTIC_SEARCH_LANDING_PAGE&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-17T12:12:14.613128"
   },
   {
     "id": "zss9mf7rcm",
