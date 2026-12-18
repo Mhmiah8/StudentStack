@@ -1959,27 +1959,6 @@
     "scraped_date": "2026-12-09T21:34:34.855775"
   },
   {
-    "id": "if5mhkuo7l",
-    "company": "Cummins",
-    "programme": "Placement Student - IT",
-    "category": "industrial-placements",
-    "categories": [
-      "IT",
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-06T00:00:00.000Z",
-    "closing_date": "2026-12-18T00:00:00.000Z",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=%22placement+student%22&lastSelectedFacet=CATEGORIES&location=United+Kingdom&locationId=300000000440593&locationLevel=country&mode=location&selectedCategoriesFacet=300000017270666&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855787"
-  },
-  {
     "id": "mt68m1yml8",
     "company": "Leonardo",
     "programme": "Industrial Placement Software Engineer",
