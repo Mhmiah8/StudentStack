@@ -500,6 +500,29 @@
     "scraped_date": "2026-12-09T21:34:46.306863"
   },
   {
+    "id": "dp903npufr",
+    "company": "QinetiQ",
+    "programme": "Data Science Graduate 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-19T00:00:00.000Z",
+    "closing_date": "2027-02-01T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate%2C-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-19T11:20:18.517531"
+  },
+  {
     "id": "dyli5k6o1l",
     "company": "Mako Trading",
     "programme": "Graduate Software Engineer",

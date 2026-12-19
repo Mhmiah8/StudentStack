@@ -14,8 +14,8 @@
       "Neil Lambeth",
       "Andy Piper"
     ],
-    "attendee_count": 14,
-    "scraped_date": "2026-12-18T11:51:54.446548"
+    "attendee_count": 16,
+    "scraped_date": "2026-12-19T11:20:32.373544"
   },
   {
     "name": "build night #4",
@@ -33,8 +33,8 @@
       "Hulm Club",
       "Alamin S"
     ],
-    "attendee_count": 23,
-    "scraped_date": "2026-12-18T11:51:54.446606"
+    "attendee_count": 0,
+    "scraped_date": "2026-12-19T11:20:32.373592"
   },
   {
     "name": "DATE TBC - Build Night London - Collabor8 x Base44",
@@ -51,7 +51,7 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-18T11:51:54.446618"
+    "scraped_date": "2026-12-19T11:20:32.373603"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -66,8 +66,8 @@
     "hosts": [
       "Noam"
     ],
-    "attendee_count": 20,
-    "scraped_date": "2026-12-18T11:51:54.446648"
+    "attendee_count": 22,
+    "scraped_date": "2026-12-19T11:20:32.373632"
   },
   {
     "name": "Lovable Hackathon with LSE Generate And YFL",
@@ -83,8 +83,26 @@
       "Hector Laine",
       "LSE Generate"
     ],
-    "attendee_count": 30,
-    "scraped_date": "2026-12-18T11:51:54.446677"
+    "attendee_count": 38,
+    "scraped_date": "2026-12-19T11:20:32.373659"
+  },
+  {
+    "name": "Builders Hackathon",
+    "date": "2027-01-16T10:00:00.000Z",
+    "end_date": "2027-01-16T14:00:00.000Z",
+    "location": "Great Portland Street, Great Portland St, London, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/f44v2zsw",
+    "hosts": [
+      "Visualist",
+      "Cherie Yang",
+      "Daniyaal"
+    ],
+    "attendee_count": 5,
+    "scraped_date": "2026-12-19T11:20:32.373672"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -102,8 +120,8 @@
       "Reuben Pritchard",
       "William Wong"
     ],
-    "attendee_count": 110,
-    "scraped_date": "2026-12-18T11:51:54.446704"
+    "attendee_count": 112,
+    "scraped_date": "2026-12-19T11:20:32.373697"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -120,7 +138,7 @@
       "Matt Lucas"
     ],
     "attendee_count": 8,
-    "scraped_date": "2026-12-18T11:51:59.180665"
+    "scraped_date": "2026-12-19T11:20:37.162995"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -138,7 +156,7 @@
       "Richard Hurtley"
     ],
     "attendee_count": 6,
-    "scraped_date": "2026-12-18T11:51:59.180700"
+    "scraped_date": "2026-12-19T11:20:37.163027"
   },
   {
     "name": "PQC for Business: Building Your Organisation’s Quantum-Security Strategy",
@@ -155,7 +173,25 @@
       "Anna Beata Kalisz Hedegaard"
     ],
     "attendee_count": 15,
-    "scraped_date": "2026-12-18T11:51:54.446736"
+    "scraped_date": "2026-12-19T11:20:32.373730"
+  },
+  {
+    "name": "Founders & Builders London",
+    "date": "2027-01-20T18:00:00.000Z",
+    "end_date": "2027-01-20T21:00:00.000Z",
+    "location": "London Startup Center, First Floor, 180 Brompton Rd, London SW3 1HQ, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/5dcgzuni",
+    "hosts": [
+      "Basak Zorlutuna",
+      "Umut Günbak",
+      "London Startup Center"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-19T11:20:32.373747"
   },
   {
     "name": "AI Builders London - Jan 20",
@@ -171,7 +207,7 @@
       "AI Builders"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-18T11:51:59.180712"
+    "scraped_date": "2026-12-19T11:20:37.163065"
   },
   {
     "name": "CMO Roundtable | From Challenger to Champion: How FinTechs Build Trust, Resilience and Reputation for the Next Stage of Growth",
@@ -187,7 +223,7 @@
       "Roberto Napolitano"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-18T11:51:54.446760"
+    "scraped_date": "2026-12-19T11:20:32.373760"
   },
   {
     "name": "Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill",
@@ -204,7 +240,7 @@
       "The Brew"
     ],
     "attendee_count": 78,
-    "scraped_date": "2026-12-18T11:51:59.180741"
+    "scraped_date": "2026-12-19T11:20:37.163097"
   },
   {
     "name": "💙 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
@@ -220,6 +256,23 @@
       "Ellie Tahmasebi"
     ],
     "attendee_count": 47,
-    "scraped_date": "2026-12-18T11:51:59.180753"
+    "scraped_date": "2026-12-19T11:20:37.163111"
+  },
+  {
+    "name": "Kestra London Build Night",
+    "date": "2027-01-21T18:30:00.000Z",
+    "end_date": "2027-01-21T21:00:00.000Z",
+    "location": "Encode Hub, 41 Pitfield St, London N1 6DA, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/encode-m6s7",
+    "hosts": [
+      "Encode Club",
+      "Adam SCHROEDER"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2026-12-19T11:20:37.163121"
   }
 ]
