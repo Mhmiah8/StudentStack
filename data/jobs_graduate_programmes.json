@@ -1384,6 +1384,29 @@
     "scraped_date": "2026-12-09T21:34:46.307497"
   },
   {
+    "id": "txrd5cap30",
+    "company": "QinetiQ",
+    "programme": "Embedded Software Engineering Graduate 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-20T00:00:00.000Z",
+    "closing_date": "2027-02-02T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Graduate-UKI-2027-Engl/1466757733/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-20T11:28:28.979535"
+  },
+  {
     "id": "u5481ody12",
     "company": "BNY Mellon",
     "programme": "2027 BNY Analyst Program - Engineering (Developer)",

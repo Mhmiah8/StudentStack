@@ -1939,26 +1939,6 @@
     "scraped_date": "2026-12-11T22:43:46.494573"
   },
   {
-    "id": "htr8d9x4ps",
-    "company": "National Audit Office",
-    "programme": "Data Science Internship 2027",
-    "category": "industrial-placements",
-    "categories": [
-      "Data Science"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-12-07T00:00:00.000Z",
-    "closing_date": "2026-12-20T00:00:00.000Z",
-    "url": "https://nao.my.site.com/xcdrecruit__Site_ExternalPositionDetails?id=aJmQ40000000B6jKAE&NAO=Linkedin&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855775"
-  },
-  {
     "id": "mt68m1yml8",
     "company": "Leonardo",
     "programme": "Industrial Placement Software Engineer",
@@ -3819,6 +3799,29 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307497"
+  },
+  {
+    "id": "txrd5cap30",
+    "company": "QinetiQ",
+    "programme": "Embedded Software Engineering Graduate 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "Software Engineering",
+      "Data Science",
+      "DevOps and Infrastructure",
+      "Cyber Security"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-20T00:00:00.000Z",
+    "closing_date": "2027-02-02T00:00:00.000Z",
+    "url": "https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Graduate-UKI-2027-Engl/1466757733/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-20T11:28:28.979535"
   },
   {
     "id": "u5481ody12",
