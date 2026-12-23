@@ -1238,6 +1238,27 @@
     "scraped_date": "2026-12-09T21:34:46.307358"
   },
   {
+    "id": "qzvnaduhxl",
+    "company": "ING",
+    "programme": "Technology Graduate Programme 2027",
+    "category": "graduate-programmes",
+    "categories": [
+      "DevOps and Infrastructure",
+      "IT"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-22T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://www.manpower.co.uk/en/job/financial-services-and-banking/technology-graduate-programme/451898?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-23T12:57:24.266812"
+  },
+  {
     "id": "r718azjmyp",
     "company": "Optiver",
     "programme": "Career Kickstarter: Women in Tech 2027",
