@@ -2018,29 +2018,5 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:46.307824"
-  },
-  {
-    "id": "zut4okkqlt",
-    "company": "Bending Spoons",
-    "programme": "Graduate data scientist",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "Promoted",
-      "Data Science",
-      "AI and Machine Learning",
-      "Cyber Security"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-09-08T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://jobs.bendingspoons.com/positions/69d8b3196288fd924641f5df?utm_source=Trackr&source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307829"
   }
 ]

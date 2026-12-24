@@ -591,6 +591,26 @@
     "scraped_date": "2026-12-09T21:34:26.779298"
   },
   {
+    "id": "ht629bblea",
+    "company": "Centrica",
+    "programme": "Technology Summer Intern",
+    "category": "summer-internships",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-23T00:00:00.000Z",
+    "closing_date": "2027-01-09T00:00:00.000Z",
+    "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Technology-Summer-Intern_R0093714?aid=15162&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-24T13:02:19.967226"
+  },
+  {
     "id": "ih0gl73ep0",
     "company": "NatWest Markets",
     "programme": "Engineering - Internship",
