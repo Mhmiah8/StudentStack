@@ -45,28 +45,6 @@
     "scraped_date": "2026-12-17T12:12:26.783110"
   },
   {
-    "id": "96ao3zuftf",
-    "company": "Engelhart",
-    "programme": "AI & Agentic Platform Intern (sandwich placement year)",
-    "category": "industrial-placements",
-    "categories": [
-      "Data Science",
-      "IT",
-      "AI and Machine Learning"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-12-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855569"
-  },
-  {
     "id": "btb0zux57y",
     "company": "Network Rail",
     "programme": "Digital and Technology Solutions Year In Industry",
@@ -167,6 +145,26 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:34.855721"
+  },
+  {
+    "id": "fpf1kh8sgh",
+    "company": "LEGO",
+    "programme": "Analytics Intern",
+    "category": "industrial-placements",
+    "categories": [
+      "Data Science"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-23T00:00:00.000Z",
+    "closing_date": "2027-01-10T00:00:00.000Z",
+    "url": "https://lego.wd103.myworkdayjobs.com/en-US/LEGO_External/job/Analytics-Intern_0000040842?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-25T12:54:52.926294"
   },
   {
     "id": "gbic6599ce",
@@ -289,28 +287,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-17T12:12:26.783362"
-  },
-  {
-    "id": "oz28ejnk7o",
-    "company": "Engelhart",
-    "programme": "Application Support Intern (sandwich placement year)",
-    "category": "industrial-placements",
-    "categories": [
-      "Data Science",
-      "IT",
-      "AI and Machine Learning"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-12-01T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429192?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:34.855912"
   },
   {
     "id": "phagqm50eh",
