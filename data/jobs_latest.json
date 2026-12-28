@@ -4475,6 +4475,26 @@
     "scraped_date": "2026-12-09T21:34:46.307750"
   },
   {
+    "id": "ypp6wlzih4",
+    "company": "Hastings Direct",
+    "programme": "Data Science Graduate",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-01T00:00:00.000Z",
+    "closing_date": "2027-01-19T00:00:00.000Z",
+    "url": "https://hastingsdirect.wd3.myworkdayjobs.com/en-GB/external_careers?q=%22data%22+graduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-28T15:18:30.845664"
+  },
+  {
     "id": "z0jyatfdal",
     "company": "CGI",
     "programme": "Technical Graduate - Cloud Engineer - 2027",
@@ -4610,24 +4630,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:57.716799"
-  },
-  {
-    "id": "b9hmme5fhi",
-    "company": "HSBC",
-    "programme": "Sheffield Tech Insight Programme",
-    "category": "spring-weeks",
-    "categories": [],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-07T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Tech_2027&utm_medium=tracker",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-11T22:44:06.020642"
   },
   {
     "id": "eb4zgd2vk4",
@@ -4772,23 +4774,5 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-09T21:34:57.716865"
-  },
-  {
-    "id": "xn49w4d0so",
-    "company": "HSBC",
-    "programme": "Women in Technology - Insight Programme",
-    "category": "spring-weeks",
-    "categories": [],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-07T00:00:00.000Z",
-    "closing_date": null,
-    "url": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Women-in-Technology-Women-who-code-Insight-Programme-S1-4NB/1376922757/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Tech_2027&utm_medium=tracker",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-11T22:44:06.020786"
   }
 ]

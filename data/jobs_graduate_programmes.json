@@ -1937,6 +1937,26 @@
     "scraped_date": "2026-12-09T21:34:46.307750"
   },
   {
+    "id": "ypp6wlzih4",
+    "company": "Hastings Direct",
+    "programme": "Data Science Graduate",
+    "category": "graduate-programmes",
+    "categories": [
+      "Data Science"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-01T00:00:00.000Z",
+    "closing_date": "2027-01-19T00:00:00.000Z",
+    "url": "https://hastingsdirect.wd3.myworkdayjobs.com/en-GB/external_careers?q=%22data%22+graduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-28T15:18:30.845664"
+  },
+  {
     "id": "z0jyatfdal",
     "company": "CGI",
     "programme": "Technical Graduate - Cloud Engineer - 2027",
