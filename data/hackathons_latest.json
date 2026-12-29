@@ -14,7 +14,7 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-28T15:18:39.669576"
+    "scraped_date": "2026-12-29T14:21:53.283195"
   },
   {
     "name": "HackWimbledon January #1",
@@ -31,8 +31,8 @@
       "Neil Lambeth",
       "Andy Piper"
     ],
-    "attendee_count": 14,
-    "scraped_date": "2026-12-28T15:18:39.669632"
+    "attendee_count": 15,
+    "scraped_date": "2026-12-29T14:21:53.283264"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -47,8 +47,8 @@
     "hosts": [
       "Noam"
     ],
-    "attendee_count": 34,
-    "scraped_date": "2026-12-28T15:18:39.669643"
+    "attendee_count": 36,
+    "scraped_date": "2026-12-29T14:21:53.283277"
   },
   {
     "name": "Build Your 2027: resolutions, visas and your next app",
@@ -65,7 +65,7 @@
       "Veronika Khudenko"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-28T15:18:44.623893"
+    "scraped_date": "2026-12-29T14:21:58.739527"
   },
   {
     "name": "Lovable Hackathon with LSE Generate And YFL",
@@ -81,8 +81,8 @@
       "Hector Laine",
       "LSE Generate"
     ],
-    "attendee_count": 45,
-    "scraped_date": "2026-12-28T15:18:39.669726"
+    "attendee_count": 46,
+    "scraped_date": "2026-12-29T14:21:53.283320"
   },
   {
     "name": "Builders Hackathon",
@@ -99,8 +99,8 @@
       "Cherie Yang",
       "Daniyaal"
     ],
-    "attendee_count": 187,
-    "scraped_date": "2026-12-28T15:18:39.669738"
+    "attendee_count": 202,
+    "scraped_date": "2026-12-29T14:21:53.283334"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -119,7 +119,7 @@
       "William Wong"
     ],
     "attendee_count": 135,
-    "scraped_date": "2026-12-28T15:18:39.669747"
+    "scraped_date": "2026-12-29T14:21:53.283343"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -136,7 +136,7 @@
       "Matt Lucas"
     ],
     "attendee_count": 12,
-    "scraped_date": "2026-12-28T15:18:44.623950"
+    "scraped_date": "2026-12-29T14:21:58.739582"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -154,7 +154,7 @@
       "Richard Hurtley"
     ],
     "attendee_count": 6,
-    "scraped_date": "2026-12-28T15:18:44.623976"
+    "scraped_date": "2026-12-29T14:21:58.739609"
   },
   {
     "name": "PQC for Business: Building Your Organisation’s Quantum-Security Strategy",
@@ -171,7 +171,7 @@
       "Anna Beata Kalisz Hedegaard"
     ],
     "attendee_count": 17,
-    "scraped_date": "2026-12-28T15:18:39.669797"
+    "scraped_date": "2026-12-29T14:21:53.283380"
   },
   {
     "name": "AI Builders London - Jan 20",
@@ -187,23 +187,7 @@
       "AI Builders"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-28T15:18:44.623988"
-  },
-  {
-    "name": "CMO Roundtable | From Challenger to Champion: How FinTechs Build Trust, Resilience and Reputation for the Next Stage of Growth",
-    "date": "2027-01-21T09:00:00.000Z",
-    "end_date": "2027-01-21T11:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/7tkve9d0",
-    "hosts": [
-      "Roberto Napolitano"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2026-12-28T15:18:39.669826"
+    "scraped_date": "2026-12-29T14:21:58.739620"
   },
   {
     "name": "Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill",
@@ -219,8 +203,8 @@
       "Anurag Jain",
       "The Brew"
     ],
-    "attendee_count": 78,
-    "scraped_date": "2026-12-28T15:18:44.624016"
+    "attendee_count": 128,
+    "scraped_date": "2026-12-29T14:21:58.739649"
   },
   {
     "name": "💙 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
@@ -236,7 +220,7 @@
       "Ellie Tahmasebi"
     ],
     "attendee_count": 47,
-    "scraped_date": "2026-12-28T15:18:44.624030"
+    "scraped_date": "2026-12-29T14:21:58.739662"
   },
   {
     "name": "Kestra London Build Night",
@@ -253,6 +237,6 @@
       "Adam SCHROEDER"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-28T15:18:44.624043"
+    "scraped_date": "2026-12-29T14:21:58.739674"
   }
 ]

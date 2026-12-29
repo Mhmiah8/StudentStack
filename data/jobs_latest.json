@@ -389,6 +389,26 @@
     "scraped_date": "2026-12-09T21:34:26.779151"
   },
   {
+    "id": "ehltqyrupu",
+    "company": "Viridien",
+    "programme": "Software Engineering Intern",
+    "category": "summer-internships",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-11-21T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://cgg.wd103.myworkdayjobs.com/en-US/viridiencareers/job/Software-Engineering-Intern_JR101336-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2026-12-29T14:21:38.794812"
+  },
+  {
     "id": "ezkl5odb9f",
     "company": "Balyasny Asset Management",
     "programme": "Software Engineering (Summer Internship)",
