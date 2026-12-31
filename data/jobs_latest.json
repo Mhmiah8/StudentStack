@@ -266,26 +266,6 @@
     "scraped_date": "2026-12-09T21:34:26.779063"
   },
   {
-    "id": "ca02tnadoi",
-    "company": "Quadrature",
-    "programme": "Quant Developer Internship",
-    "category": "summer-internships",
-    "categories": [
-      "Quant Developer"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-08-01T00:00:00.000Z",
-    "closing_date": "2026-12-31T00:00:00.000Z",
-    "url": "https://job-boards.greenhouse.io/quadraturecapital/jobs/4255974?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779074"
-  },
-  {
     "id": "cddsrhma5j",
     "company": "Virtu Financial",
     "programme": "2027 Internship - Software Engineer",
@@ -1284,26 +1264,6 @@
     "scraped_date": "2026-12-22T13:17:50.698880"
   },
   {
-    "id": "qvefartzmq",
-    "company": "AVEVA",
-    "programme": "Software Developer Intern",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-31T00:00:00.000Z",
-    "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779672"
-  },
-  {
     "id": "r1cg361uv3",
     "company": "Jump Trading",
     "programme": "Campus Software Engineer (Intern)",
@@ -1587,26 +1547,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-11T22:43:37.226479"
-  },
-  {
-    "id": "whfx1phw0f",
-    "company": "M&G",
-    "programme": "Technology Internship",
-    "category": "summer-internships",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-12T00:00:00.000Z",
-    "closing_date": "2026-12-31T00:00:00.000Z",
-    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential?q=Technology+Internship&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:26.779867"
   },
   {
     "id": "wwqgddscoq",
@@ -2726,27 +2666,6 @@
     "scraped_date": "2026-12-09T21:34:46.306596"
   },
   {
-    "id": "7ny7y5n0tq",
-    "company": "AVEVA",
-    "programme": "Cloud Operations & Infrastructure Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "DevOps and Infrastructure"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-31T00:00:00.000Z",
-    "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cloud-Operations---Infrastructure-Graduate---Derry_R015076?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.306621"
-  },
-  {
     "id": "7zoqa0q358",
     "company": "Severn Trent",
     "programme": "Graduate Data and Digital Programme",
@@ -3674,27 +3593,6 @@
     "scraped_date": "2026-12-09T21:34:46.307257"
   },
   {
-    "id": "p2tfiak64s",
-    "company": "AVEVA",
-    "programme": "Software Developer Graduate",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering",
-      "DevOps and Infrastructure"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-17T00:00:00.000Z",
-    "closing_date": "2026-12-31T00:00:00.000Z",
-    "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Software-Developer-Graduate---UK_R015080-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307307"
-  },
-  {
     "id": "p4nd5m6xsb",
     "company": "Midsummer Energy",
     "programme": "Graduate Software Design Engineer",
@@ -4256,26 +4154,6 @@
     "cv_required": "Yes",
     "rolling": null,
     "scraped_date": "2026-12-22T13:17:55.853480"
-  },
-  {
-    "id": "vwv4684uxo",
-    "company": "Vodafone",
-    "programme": "Graduate Technology Future Leader Programme",
-    "category": "graduate-programmes",
-    "categories": [
-      "Software Engineering"
-    ],
-    "season": "2027",
-    "region": "UK",
-    "locations": "UK",
-    "opening_date": "2026-11-04T00:00:00.000Z",
-    "closing_date": "2026-12-31T00:00:00.000Z",
-    "url": "https://opportunities.vodafone.com/job/Newbury-VodafoneThree-Graduate-Technology-Future-Leader-Programme/1454102533/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-    "format": null,
-    "eligibility": null,
-    "cv_required": "Yes",
-    "rolling": null,
-    "scraped_date": "2026-12-09T21:34:46.307611"
   },
   {
     "id": "wlpnd17aax",
