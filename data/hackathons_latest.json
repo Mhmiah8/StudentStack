@@ -14,7 +14,7 @@
       "Ore Segal"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-31T13:45:22.420570"
+    "scraped_date": "2027-01-01T14:19:21.961821"
   },
   {
     "name": "HackWimbledon January #1",
@@ -32,7 +32,7 @@
       "Andy Piper"
     ],
     "attendee_count": 20,
-    "scraped_date": "2026-12-31T13:45:22.420634"
+    "scraped_date": "2027-01-01T14:19:21.961891"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -48,7 +48,7 @@
       "Noam"
     ],
     "attendee_count": 41,
-    "scraped_date": "2026-12-31T13:45:22.420661"
+    "scraped_date": "2027-01-01T14:19:21.961906"
   },
   {
     "name": "Build Your 2027: resolutions, visas and your next app",
@@ -65,7 +65,7 @@
       "Veronika Khudenko"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-31T13:45:26.998774"
+    "scraped_date": "2027-01-01T14:19:27.108032"
   },
   {
     "name": "Lovable Hackathon with LSE Generate And YFL",
@@ -82,7 +82,23 @@
       "LSE Generate"
     ],
     "attendee_count": 48,
-    "scraped_date": "2026-12-31T13:45:22.420703"
+    "scraped_date": "2027-01-01T14:19:21.961948"
+  },
+  {
+    "name": "Resolutions That Run Themselves: Building with Notion and Claude",
+    "date": "2027-01-14T18:00:00.000Z",
+    "end_date": "2027-01-14T21:00:00.000Z",
+    "location": "The Fenchurch Building (The Walkie-Talkie), 20 Fenchurch St, London EC3M 8AF, UK",
+    "city": "London",
+    "country": "United Kingdom",
+    "is_uk": true,
+    "is_virtual": false,
+    "url": "https://lu.ma/aiafter5-acct",
+    "hosts": [
+      "Mélissa Chan-Cheape"
+    ],
+    "attendee_count": 0,
+    "scraped_date": "2027-01-01T14:19:27.108080"
   },
   {
     "name": "Builders Hackathon",
@@ -99,8 +115,8 @@
       "Cherie Yang",
       "Daniyaal"
     ],
-    "attendee_count": 205,
-    "scraped_date": "2026-12-31T13:45:22.420718"
+    "attendee_count": 204,
+    "scraped_date": "2027-01-01T14:19:21.961963"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -119,7 +135,7 @@
       "William Wong"
     ],
     "attendee_count": 135,
-    "scraped_date": "2026-12-31T13:45:22.420728"
+    "scraped_date": "2027-01-01T14:19:21.961974"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -136,7 +152,7 @@
       "Matt Lucas"
     ],
     "attendee_count": 12,
-    "scraped_date": "2026-12-31T13:45:26.998897"
+    "scraped_date": "2027-01-01T14:19:27.108124"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -154,7 +170,7 @@
       "Richard Hurtley"
     ],
     "attendee_count": 7,
-    "scraped_date": "2026-12-31T13:45:26.998933"
+    "scraped_date": "2027-01-01T14:19:27.108156"
   },
   {
     "name": "PQC for Business: Building Your Organisation’s Quantum-Security Strategy",
@@ -171,7 +187,7 @@
       "Anna Beata Kalisz Hedegaard"
     ],
     "attendee_count": 17,
-    "scraped_date": "2026-12-31T13:45:22.420775"
+    "scraped_date": "2027-01-01T14:19:21.962019"
   },
   {
     "name": "AI Builders London - Jan 20",
@@ -187,7 +203,7 @@
       "AI Builders"
     ],
     "attendee_count": 0,
-    "scraped_date": "2026-12-31T13:45:26.998950"
+    "scraped_date": "2027-01-01T14:19:27.108171"
   },
   {
     "name": "Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill",
@@ -204,7 +220,7 @@
       "The Brew"
     ],
     "attendee_count": 128,
-    "scraped_date": "2026-12-31T13:45:26.998989"
+    "scraped_date": "2027-01-01T14:19:27.108205"
   },
   {
     "name": "💙 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
@@ -220,6 +236,6 @@
       "Ellie Tahmasebi"
     ],
     "attendee_count": 47,
-    "scraped_date": "2026-12-31T13:45:26.999006"
+    "scraped_date": "2027-01-01T14:19:27.108221"
   }
 ]

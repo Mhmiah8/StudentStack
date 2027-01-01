@@ -1406,6 +1406,26 @@
     "scraped_date": "2026-12-09T21:34:26.779719"
   },
   {
+    "id": "selery4p7x",
+    "company": "NCR Voyix",
+    "programme": "Software Engineer Intern",
+    "category": "summer-internships",
+    "categories": [
+      "Software Engineering"
+    ],
+    "season": "2027",
+    "region": "UK",
+    "locations": "UK",
+    "opening_date": "2026-12-21T00:00:00.000Z",
+    "closing_date": null,
+    "url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+    "format": null,
+    "eligibility": null,
+    "cv_required": "Yes",
+    "rolling": null,
+    "scraped_date": "2027-01-01T14:19:07.467249"
+  },
+  {
     "id": "t4367rs50l",
     "company": "EY",
     "programme": "Technology Risk Summer Internship - 2027",
