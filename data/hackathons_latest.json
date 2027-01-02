@@ -1,22 +1,5 @@
 [
   {
-    "name": "DATE TBC - Build Night London - Collabor8 x Base44",
-    "date": "2027-01-01T15:00:00.000Z",
-    "end_date": "2027-01-01T20:00:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/g9781sxr",
-    "hosts": [
-      "Joshua Grant",
-      "Ore Segal"
-    ],
-    "attendee_count": 0,
-    "scraped_date": "2027-01-01T14:19:21.961821"
-  },
-  {
     "name": "HackWimbledon January #1",
     "date": "2027-01-10T12:00:00.000Z",
     "end_date": "2027-01-10T16:00:00.000Z",
@@ -32,7 +15,7 @@
       "Andy Piper"
     ],
     "attendee_count": 20,
-    "scraped_date": "2027-01-01T14:19:21.961891"
+    "scraped_date": "2027-01-02T12:53:08.698837"
   },
   {
     "name": "Campaign Lab Winter Hack Night!",
@@ -47,8 +30,8 @@
     "hosts": [
       "Noam"
     ],
-    "attendee_count": 41,
-    "scraped_date": "2027-01-01T14:19:21.961906"
+    "attendee_count": 42,
+    "scraped_date": "2027-01-02T12:53:08.698868"
   },
   {
     "name": "Build Your 2027: resolutions, visas and your next app",
@@ -65,7 +48,7 @@
       "Veronika Khudenko"
     ],
     "attendee_count": 0,
-    "scraped_date": "2027-01-01T14:19:27.108032"
+    "scraped_date": "2027-01-02T12:53:13.151083"
   },
   {
     "name": "Lovable Hackathon with LSE Generate And YFL",
@@ -81,8 +64,8 @@
       "Hector Laine",
       "LSE Generate"
     ],
-    "attendee_count": 48,
-    "scraped_date": "2027-01-01T14:19:21.961948"
+    "attendee_count": 49,
+    "scraped_date": "2027-01-02T12:53:08.698913"
   },
   {
     "name": "Resolutions That Run Themselves: Building with Notion and Claude",
@@ -98,7 +81,7 @@
       "Mélissa Chan-Cheape"
     ],
     "attendee_count": 0,
-    "scraped_date": "2027-01-01T14:19:27.108080"
+    "scraped_date": "2027-01-02T12:53:13.151125"
   },
   {
     "name": "Builders Hackathon",
@@ -116,7 +99,7 @@
       "Daniyaal"
     ],
     "attendee_count": 204,
-    "scraped_date": "2027-01-01T14:19:21.961963"
+    "scraped_date": "2027-01-02T12:53:08.698926"
   },
   {
     "name": "House London! #4 | Data Hackathon",
@@ -134,8 +117,8 @@
       "Reuben Pritchard",
       "William Wong"
     ],
-    "attendee_count": 135,
-    "scraped_date": "2027-01-01T14:19:21.961974"
+    "attendee_count": 134,
+    "scraped_date": "2027-01-02T12:53:08.698936"
   },
   {
     "name": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
@@ -151,8 +134,8 @@
       "Maria van der Poel",
       "Matt Lucas"
     ],
-    "attendee_count": 12,
-    "scraped_date": "2027-01-01T14:19:27.108124"
+    "attendee_count": 13,
+    "scraped_date": "2027-01-02T12:53:13.151171"
   },
   {
     "name": "Retail Leaders' Breakfast: how to build AI agents for your business",
@@ -170,7 +153,7 @@
       "Richard Hurtley"
     ],
     "attendee_count": 7,
-    "scraped_date": "2027-01-01T14:19:27.108156"
+    "scraped_date": "2027-01-02T12:53:13.151199"
   },
   {
     "name": "PQC for Business: Building Your Organisation’s Quantum-Security Strategy",
@@ -187,7 +170,7 @@
       "Anna Beata Kalisz Hedegaard"
     ],
     "attendee_count": 17,
-    "scraped_date": "2027-01-01T14:19:21.962019"
+    "scraped_date": "2027-01-02T12:53:08.698976"
   },
   {
     "name": "AI Builders London - Jan 20",
@@ -203,7 +186,7 @@
       "AI Builders"
     ],
     "attendee_count": 0,
-    "scraped_date": "2027-01-01T14:19:27.108171"
+    "scraped_date": "2027-01-02T12:53:13.151212"
   },
   {
     "name": "Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill",
@@ -220,22 +203,6 @@
       "The Brew"
     ],
     "attendee_count": 128,
-    "scraped_date": "2027-01-01T14:19:27.108205"
-  },
-  {
-    "name": "💙 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
-    "date": "2027-01-21T18:00:00.000Z",
-    "end_date": "2027-01-21T20:30:00.000Z",
-    "location": "",
-    "city": "London",
-    "country": "United Kingdom",
-    "is_uk": true,
-    "is_virtual": false,
-    "url": "https://lu.ma/wmly44v4",
-    "hosts": [
-      "Ellie Tahmasebi"
-    ],
-    "attendee_count": 47,
-    "scraped_date": "2027-01-01T14:19:27.108221"
+    "scraped_date": "2027-01-02T12:53:13.151264"
   }
 ]
